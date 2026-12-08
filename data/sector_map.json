@@ -3,344 +3,337 @@
 "industry": "Diagnostics & Research",
 "name": "Agilent Technologies, Inc.",
 "sector": "Healthcare",
-"shares": 281965813,
-"updated": "2026-10-22"
+"shares": 281849415,
+"updated": "2026-12-08"
 },
 "AAPL": {
 "industry": "Consumer Electronics",
 "name": "Apple Inc.",
 "sector": "Technology",
-"shares": 14594180000,
-"updated": "2026-10-22"
+"shares": 14532182000,
+"updated": "2026-12-08"
 },
 "ABBV": {
 "industry": "Drug Manufacturers - General",
 "name": "AbbVie Inc.",
 "sector": "Healthcare",
-"shares": 1767117285,
-"updated": "2026-10-22"
+"shares": 1767616306,
+"updated": "2026-12-08"
 },
 "ABNB": {
 "industry": "Travel Services",
 "name": "Airbnb, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 419529556,
-"updated": "2026-10-22"
+"shares": 424579862,
+"updated": "2026-12-08"
 },
 "ABT": {
 "industry": "Medical Devices",
 "name": "Abbott Laboratories",
 "sector": "Healthcare",
-"shares": 1730383296,
-"updated": "2026-10-22"
+"shares": 1731941601,
+"updated": "2026-12-08"
 },
 "ACGL": {
 "industry": "Insurance - Diversified",
 "name": "Arch Capital Group Ltd.",
 "sector": "Financial Services",
-"shares": 341229126,
-"updated": "2026-10-22"
+"shares": 325525336,
+"updated": "2026-12-08"
 },
 "ACN": {
 "industry": "Information Technology Services",
 "name": "Accenture plc",
 "sector": "Technology",
-"shares": 611942109,
-"updated": "2026-10-22"
+"shares": 590737475,
+"updated": "2026-12-08"
 },
 "ADBE": {
 "industry": "Software - Application",
 "name": "Adobe Inc.",
 "sector": "Technology",
 "shares": 389200000,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "ADI": {
 "industry": "Semiconductors",
 "name": "Analog Devices, Inc.",
 "sector": "Technology",
-"shares": 484565465,
-"updated": "2026-10-22"
+"shares": 482676413,
+"updated": "2026-12-08"
 },
 "ADM": {
 "industry": "Farm Products",
 "name": "Archer-Daniels-Midland Company",
 "sector": "Consumer Defensive",
-"shares": 481959583,
-"updated": "2026-10-22"
+"shares": 475919192,
+"updated": "2026-12-08"
 },
 "ADP": {
 "industry": "Software - Application",
 "name": "Automatic Data Processing, Inc.",
 "sector": "Technology",
-"shares": 396251548,
-"updated": "2026-10-22"
+"shares": 394759432,
+"updated": "2026-12-08"
 },
 "ADSK": {
 "industry": "Software - Application",
 "name": "Autodesk, Inc.",
 "sector": "Technology",
-"shares": 209000000,
-"updated": "2026-10-22"
+"shares": 208000000,
+"updated": "2026-12-08"
 },
 "AEE": {
 "industry": "Utilities - Regulated Electric",
 "name": "Ameren Corporation",
 "sector": "Utilities",
-"shares": 276843251,
-"updated": "2026-10-22"
+"shares": 276937491,
+"updated": "2026-12-08"
 },
 "AEP": {
 "industry": "Utilities - Regulated Electric",
 "name": "American Electric Power Company",
 "sector": "Utilities",
-"shares": 544397352,
-"updated": "2026-10-22"
-},
-"AES": {
-"industry": "Utilities - Diversified",
-"name": "The AES Corporation",
-"sector": "Utilities",
-"shares": 713438630,
-"updated": "2026-10-22"
+"shares": 544526330,
+"updated": "2026-12-08"
 },
 "AFL": {
 "industry": "Insurance - Life",
 "name": "AFLAC Incorporated",
 "sector": "Financial Services",
-"shares": 501343298,
-"updated": "2026-10-22"
+"shares": 494607060,
+"updated": "2026-12-08"
 },
 "AIG": {
 "industry": "Insurance - Diversified",
 "name": "American International Group, I",
 "sector": "Financial Services",
-"shares": 522893169,
-"updated": "2026-10-22"
+"shares": 518438878,
+"updated": "2026-12-08"
 },
 "AIZ": {
 "industry": "Insurance - Property & Casualty",
 "name": "Assurant, Inc.",
 "sector": "Financial Services",
-"shares": 49323767,
-"updated": "2026-10-22"
+"shares": 49066851,
+"updated": "2026-12-08"
 },
 "AJG": {
 "industry": "Insurance Brokers",
 "name": "Arthur J. Gallagher & Co.",
 "sector": "Financial Services",
-"shares": 256341000,
-"updated": "2026-10-22"
+"shares": 256415000,
+"updated": "2026-12-08"
 },
 "AKAM": {
 "industry": "Software - Infrastructure",
 "name": "Akamai Technologies, Inc.",
 "sector": "Technology",
-"shares": 143716609,
-"updated": "2026-10-22"
+"shares": 144229175,
+"updated": "2026-12-08"
 },
 "ALB": {
 "industry": "Specialty Chemicals",
 "name": "Albemarle Corporation",
 "sector": "Basic Materials",
-"shares": 118005057,
-"updated": "2026-10-22"
+"shares": 118009849,
+"updated": "2026-12-08"
 },
 "ALGN": {
 "industry": "Medical Instruments & Supplies",
 "name": "Align Technology, Inc.",
 "sector": "Healthcare",
-"shares": 71039852,
-"updated": "2026-10-22"
+"shares": 70487053,
+"updated": "2026-12-08"
 },
 "ALL": {
 "industry": "Insurance - Property & Casualty",
 "name": "Allstate Corporation (The)",
 "sector": "Financial Services",
-"shares": 252857950,
-"updated": "2026-10-22"
+"shares": 247449496,
+"updated": "2026-12-08"
 },
 "ALLE": {
 "industry": "Security & Protection Services",
 "name": "Allegion plc",
 "sector": "Industrials",
-"shares": 85036786,
-"updated": "2026-10-22"
+"shares": 84321432,
+"updated": "2026-12-08"
 },
 "AMAT": {
 "industry": "Semiconductor Equipment & Materials",
 "name": "Applied Materials, Inc.",
 "sector": "Technology",
 "shares": 793597443,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "AMCR": {
 "industry": "Packaging & Containers",
 "name": "Amcor plc",
 "sector": "Consumer Cyclical",
-"shares": 461945690,
-"updated": "2026-10-22"
+"shares": 461845690,
+"updated": "2026-12-08"
 },
 "AMD": {
 "industry": "Semiconductors",
 "name": "Advanced Micro Devices, Inc.",
 "sector": "Technology",
-"shares": 1632475042,
-"updated": "2026-10-22"
+"shares": 1655065573,
+"updated": "2026-12-08"
 },
 "AME": {
 "industry": "Specialty Industrial Machinery",
 "name": "AMETEK, Inc.",
 "sector": "Industrials",
-"shares": 229261244,
-"updated": "2026-10-22"
+"shares": 229317998,
+"updated": "2026-12-08"
 },
 "AMGN": {
 "industry": "Drug Manufacturers - General",
 "name": "Amgen Inc.",
 "sector": "Healthcare",
-"shares": 540632005,
-"updated": "2026-10-22"
+"shares": 540911490,
+"updated": "2026-12-08"
 },
 "AMP": {
 "industry": "Asset Management",
 "name": "Ameriprise Financial, Inc.",
 "sector": "Financial Services",
-"shares": 88333219,
-"updated": "2026-10-22"
+"shares": 86812469,
+"updated": "2026-12-08"
 },
 "AMT": {
 "industry": "REIT - Specialty",
 "name": "American Tower Corporation (REI",
 "sector": "Real Estate",
-"shares": 465960048,
-"updated": "2026-10-22"
+"shares": 463763555,
+"updated": "2026-12-08"
 },
 "AMZN": {
 "industry": "Internet Retail",
 "name": "Amazon.com, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 10786313572,
-"updated": "2026-10-22"
+"shares": 10813138306,
+"updated": "2026-12-08"
 },
 "ANET": {
 "industry": "Computer Hardware",
 "name": "Arista Networks, Inc.",
 "sector": "Technology",
-"shares": 1261224648,
-"updated": "2026-10-22"
+"shares": 1263402335,
+"updated": "2026-12-08"
 },
 "AON": {
 "industry": "Insurance Brokers",
 "name": "Aon plc",
 "sector": "Financial Services",
-"shares": 212125434,
-"updated": "2026-10-22"
+"shares": 212157176,
+"updated": "2026-12-08"
 },
 "AOS": {
 "industry": "Specialty Industrial Machinery",
 "name": "A.O. Smith Corporation",
 "sector": "Industrials",
-"shares": 110047214,
-"updated": "2026-10-22"
+"shares": 108468717,
+"updated": "2026-12-08"
 },
 "APA": {
 "industry": "Oil & Gas E&P",
 "name": "APA Corporation",
 "sector": "Energy",
-"shares": 350351510,
-"updated": "2026-10-22"
+"shares": 335756005,
+"updated": "2026-12-08"
 },
 "APD": {
 "industry": "Specialty Chemicals",
 "name": "Air Products and Chemicals, Inc",
 "sector": "Basic Materials",
-"shares": 222685530,
-"updated": "2026-10-22"
+"shares": 222693409,
+"updated": "2026-12-08"
 },
 "APH": {
 "industry": "Electronic Components",
 "name": "Amphenol Corporation",
 "sector": "Technology",
-"shares": 2465966914,
-"updated": "2026-10-22"
+"shares": 2469261188,
+"updated": "2026-12-08"
 },
 "APO": {
 "industry": "Asset Management",
 "name": "Apollo Global Management, Inc. ",
 "sector": "Financial Services",
-"shares": 590543159,
-"updated": "2026-10-22"
+"shares": 590432584,
+"updated": "2026-12-08"
 },
 "APP": {
 "industry": "Advertising Agencies",
 "name": "Applovin Corporation",
 "sector": "Communication Services",
-"shares": 305732000,
-"updated": "2026-10-22"
+"shares": 301258338,
+"updated": "2026-12-08"
 },
 "APTV": {
 "industry": "Auto Parts",
 "name": "Aptiv PLC",
 "sector": "Consumer Cyclical",
-"shares": 207633331,
-"updated": "2026-10-22"
+"shares": 202430074,
+"updated": "2026-12-08"
 },
 "ARE": {
-"industry": "REIT - Office",
+"industry": "REIT - Healthcare Facilities",
 "name": "Alexandria Real Estate Equities",
 "sector": "Real Estate",
-"shares": 172095277,
-"updated": "2026-10-22"
+"shares": 174160645,
+"updated": "2026-12-08"
 },
 "ARES": {
 "industry": "Asset Management",
 "name": "Ares Management Corporation",
 "sector": "Financial Services",
-"shares": 223957742,
-"updated": "2026-10-22"
+"shares": 224138030,
+"updated": "2026-12-08"
 },
 "ATO": {
 "industry": "Utilities - Regulated Gas",
 "name": "Atmos Energy Corporation",
 "sector": "Utilities",
-"shares": 168988553,
-"updated": "2026-10-22"
+"shares": 170210681,
+"updated": "2026-12-08"
 },
 "AVGO": {
 "industry": "Semiconductors",
 "name": "Broadcom Inc.",
 "sector": "Technology",
 "shares": 4773629865,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "AVY": {
 "industry": "Packaging & Containers",
 "name": "Avery Dennison Corporation",
 "sector": "Consumer Cyclical",
-"shares": 75788142,
-"updated": "2026-10-22"
+"shares": 75511437,
+"updated": "2026-12-08"
 },
 "AWK": {
 "industry": "Utilities - Regulated Water",
 "name": "American Water Works Company, I",
 "sector": "Utilities",
-"shares": 198728989,
-"updated": "2026-10-22"
+"shares": 199104661,
+"updated": "2026-12-08"
 },
 "AXON": {
 "industry": "Aerospace & Defense",
 "name": "Axon Enterprise, Inc.",
 "sector": "Industrials",
-"shares": 81237415,
-"updated": "2026-10-22"
+"shares": 81432712,
+"updated": "2026-12-08"
 },
 "AXP": {
 "industry": "Credit Services",
 "name": "American Express Company",
 "sector": "Financial Services",
-"shares": 675309833,
-"updated": "2026-10-22"
+"shares": 670552018,
+"updated": "2026-12-08"
 },
 "AZO": {
 "industry": "Auto Parts",
@@ -353,43 +346,43 @@
 "industry": "Aerospace & Defense",
 "name": "Boeing Company (The)",
 "sector": "Industrials",
-"shares": 790370020,
-"updated": "2026-10-22"
+"shares": 792449940,
+"updated": "2026-12-08"
 },
 "BAC": {
 "industry": "Banks - Diversified",
 "name": "Bank of America Corporation",
 "sector": "Financial Services",
-"shares": 6992748365,
-"updated": "2026-10-22"
+"shares": 6900209006,
+"updated": "2026-12-08"
 },
 "BALL": {
 "industry": "Packaging & Containers",
 "name": "Ball Corporation",
 "sector": "Consumer Cyclical",
-"shares": 264703357,
-"updated": "2026-10-22"
+"shares": 260291542,
+"updated": "2026-12-08"
 },
 "BAX": {
 "industry": "Medical Instruments & Supplies",
 "name": "Baxter International Inc.",
 "sector": "Healthcare",
-"shares": 516995999,
-"updated": "2026-10-22"
+"shares": 517348188,
+"updated": "2026-12-08"
 },
 "BBY": {
 "industry": "Specialty Retail",
 "name": "Best Buy Co., Inc.",
 "sector": "Consumer Cyclical",
-"shares": 209727698,
-"updated": "2026-10-22"
+"shares": 208672334,
+"updated": "2026-12-08"
 },
 "BDX": {
 "industry": "Medical Instruments & Supplies",
 "name": "Becton, Dickinson and Company",
 "sector": "Healthcare",
-"shares": 272386800,
-"updated": "2026-10-22"
+"shares": 271102845,
+"updated": "2026-12-08"
 },
 "BE": {
 "industry": "Electrical Equipment & Parts",
@@ -402,1296 +395,1296 @@
 "industry": "Asset Management",
 "name": "Franklin Templeton, Inc.",
 "sector": "Financial Services",
-"shares": 508076910,
-"updated": "2026-10-22"
+"shares": 512500000,
+"updated": "2026-12-08"
 },
 "BF-B": {
 "industry": "Beverages - Wineries & Distilleries",
 "name": "Brown Forman Inc",
 "sector": "Consumer Defensive",
 "shares": 290383416,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "BG": {
 "industry": "Farm Products",
 "name": "Bunge Limited",
 "sector": "Consumer Defensive",
-"shares": 192119123,
-"updated": "2026-10-22"
+"shares": 192142343,
+"updated": "2026-12-08"
 },
 "BIIB": {
 "industry": "Drug Manufacturers - General",
 "name": "Biogen Inc.",
 "sector": "Healthcare",
-"shares": 147753998,
-"updated": "2026-10-22"
+"shares": 147820223,
+"updated": "2026-12-08"
 },
 "BKNG": {
 "industry": "Travel Services",
 "name": "Booking Holdings Inc. Common St",
 "sector": "Consumer Cyclical",
-"shares": 751380500,
-"updated": "2026-10-22"
+"shares": 743701257,
+"updated": "2026-12-08"
 },
 "BKR": {
 "industry": "Oil & Gas Equipment & Services",
 "name": "Baker Hughes Company",
 "sector": "Energy",
-"shares": 992674071,
-"updated": "2026-10-22"
+"shares": 993078473,
+"updated": "2026-12-08"
 },
 "BLK": {
 "industry": "Asset Management",
 "name": "BlackRock, Inc.",
 "sector": "Financial Services",
-"shares": 154869259,
-"updated": "2026-10-22"
+"shares": 154423421,
+"updated": "2026-12-08"
 },
 "BMY": {
 "industry": "Drug Manufacturers - General",
 "name": "Bristol-Myers Squibb Company",
 "sector": "Healthcare",
-"shares": 2042714656,
-"updated": "2026-10-22"
+"shares": 2044085831,
+"updated": "2026-12-08"
 },
 "BNY": {
 "industry": "Banks - Diversified",
 "name": "The Bank of New York Mellon Cor",
 "sector": "Financial Services",
-"shares": 678504142,
-"updated": "2026-10-22"
+"shares": 672898490,
+"updated": "2026-12-08"
 },
 "BR": {
 "industry": "Information Technology Services",
 "name": "Broadridge Financial Solutions,",
 "sector": "Technology",
-"shares": 112900032,
-"updated": "2026-10-22"
+"shares": 113106236,
+"updated": "2026-12-08"
 },
 "BRK-B": {
 "industry": "Insurance - Diversified",
 "name": "Berkshire Hathaway Inc. New",
 "sector": "Financial Services",
-"shares": 1408035161,
-"updated": "2026-10-22"
+"shares": 1403805594,
+"updated": "2026-12-08"
 },
 "BRO": {
 "industry": "Insurance Brokers",
 "name": "Brown & Brown, Inc.",
 "sector": "Financial Services",
-"shares": 334610357,
-"updated": "2026-10-22"
+"shares": 331691829,
+"updated": "2026-12-08"
 },
 "BSX": {
 "industry": "Medical Devices",
 "name": "Boston Scientific Corporation",
 "sector": "Healthcare",
-"shares": 1449229526,
-"updated": "2026-10-22"
+"shares": 1449473222,
+"updated": "2026-12-08"
 },
 "BX": {
 "industry": "Asset Management",
 "name": "Blackstone Inc.",
 "sector": "Financial Services",
-"shares": 750625114,
-"updated": "2026-10-22"
+"shares": 751115317,
+"updated": "2026-12-08"
 },
 "BXP": {
 "industry": "REIT - Office",
 "name": "BXP, Inc.",
 "sector": "Real Estate",
-"shares": 159661556,
-"updated": "2026-10-22"
+"shares": 159713264,
+"updated": "2026-12-08"
 },
 "C": {
 "industry": "Banks - Diversified",
 "name": "Citigroup, Inc.",
 "sector": "Financial Services",
-"shares": 1677436783,
-"updated": "2026-10-22"
+"shares": 1655204519,
+"updated": "2026-12-08"
 },
 "CAH": {
 "industry": "Medical Distribution",
 "name": "Cardinal Health, Inc.",
 "sector": "Healthcare",
-"shares": 231559345,
-"updated": "2026-10-22"
+"shares": 231136655,
+"updated": "2026-12-08"
 },
 "CARR": {
 "industry": "Building Products & Equipment",
 "name": "Carrier Global Corporation",
 "sector": "Industrials",
-"shares": 824325057,
-"updated": "2026-10-22"
+"shares": 818160206,
+"updated": "2026-12-08"
 },
 "CASY": {
 "industry": "Specialty Retail",
 "name": "Caseys General Stores, Inc.",
 "sector": "Consumer Cyclical",
 "shares": 36960167,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "CAT": {
 "industry": "Farm & Heavy Construction Machinery",
 "name": "Caterpillar, Inc.",
 "sector": "Industrials",
-"shares": 459674889,
-"updated": "2026-10-22"
+"shares": 457594174,
+"updated": "2026-12-08"
 },
 "CB": {
 "industry": "Insurance - Property & Casualty",
 "name": "Chubb Limited",
 "sector": "Financial Services",
-"shares": 385799859,
-"updated": "2026-10-22"
+"shares": 382079222,
+"updated": "2026-12-08"
 },
 "CBOE": {
 "industry": "Financial Data & Stock Exchanges",
 "name": "Cboe Global Markets, Inc.",
 "sector": "Financial Services",
-"shares": 104431019,
-"updated": "2026-10-22"
+"shares": 104330235,
+"updated": "2026-12-08"
 },
 "CBRE": {
 "industry": "Real Estate Services",
 "name": "CBRE Group Inc",
 "sector": "Real Estate",
-"shares": 289575298,
-"updated": "2026-10-22"
+"shares": 288196254,
+"updated": "2026-12-08"
 },
 "CCI": {
 "industry": "REIT - Specialty",
 "name": "Crown Castle Inc.",
 "sector": "Real Estate",
-"shares": 437000000,
-"updated": "2026-10-22"
+"shares": 425481189,
+"updated": "2026-12-08"
 },
 "CCL": {
 "industry": "Travel Services",
 "name": "Carnival Corporation Ltd.",
 "sector": "Consumer Cyclical",
 "shares": 1344610129,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "CDNS": {
 "industry": "Software - Application",
 "name": "Cadence Design Systems, Inc.",
 "sector": "Technology",
-"shares": 275393000,
-"updated": "2026-10-22"
+"shares": 274379000,
+"updated": "2026-12-08"
 },
 "CDW": {
 "industry": "Information Technology Services",
 "name": "CDW Corporation",
 "sector": "Technology",
-"shares": 125017426,
-"updated": "2026-10-22"
+"shares": 124809323,
+"updated": "2026-12-08"
 },
 "CEG": {
 "industry": "Utilities - Independent Power Producers",
 "name": "Constellation Energy Corporatio",
 "sector": "Utilities",
-"shares": 354307379,
-"updated": "2026-10-22"
+"shares": 351608504,
+"updated": "2026-12-08"
 },
 "CF": {
 "industry": "Agricultural Inputs",
 "name": "CF Industries Holdings, Inc.",
 "sector": "Basic Materials",
-"shares": 151338130,
-"updated": "2026-10-22"
+"shares": 146284911,
+"updated": "2026-12-08"
 },
 "CFG": {
 "industry": "Banks - Regional",
 "name": "Citizens Financial Group, Inc.",
 "sector": "Financial Services",
-"shares": 421176788,
-"updated": "2026-10-22"
+"shares": 419195029,
+"updated": "2026-12-08"
 },
 "CHD": {
 "industry": "Household & Personal Products",
 "name": "Church & Dwight Company, Inc.",
 "sector": "Consumer Defensive",
-"shares": 237203907,
-"updated": "2026-10-22"
+"shares": 236032052,
+"updated": "2026-12-08"
 },
 "CHRW": {
 "industry": "Integrated Freight & Logistics",
 "name": "C.H. Robinson Worldwide, Inc.",
 "sector": "Industrials",
-"shares": 116648446,
-"updated": "2026-10-22"
+"shares": 115941629,
+"updated": "2026-12-08"
 },
 "CHTR": {
 "industry": "Telecom Services",
 "name": "Charter Communications, Inc.",
 "sector": "Communication Services",
-"shares": 114457596,
-"updated": "2026-10-22"
+"shares": 114454220,
+"updated": "2026-12-08"
 },
 "CI": {
 "industry": "Healthcare Plans",
 "name": "The Cigna Group",
 "sector": "Healthcare",
-"shares": 264240486,
-"updated": "2026-10-22"
+"shares": 263502561,
+"updated": "2026-12-08"
 },
 "CIEN": {
 "industry": "Communication Equipment",
 "name": "Ciena Corporation",
 "sector": "Technology",
 "shares": 141808525,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "CINF": {
 "industry": "Insurance - Property & Casualty",
 "name": "Cincinnati Financial Corporatio",
 "sector": "Financial Services",
-"shares": 153478045,
-"updated": "2026-10-22"
+"shares": 153510324,
+"updated": "2026-12-08"
 },
 "CL": {
 "industry": "Household & Personal Products",
 "name": "Colgate-Palmolive Company",
 "sector": "Consumer Defensive",
-"shares": 797172829,
-"updated": "2026-10-22"
+"shares": 794920513,
+"updated": "2026-12-08"
 },
 "CLX": {
 "industry": "Household & Personal Products",
 "name": "Clorox Company (The)",
 "sector": "Consumer Defensive",
-"shares": 120938184,
-"updated": "2026-10-22"
+"shares": 121147396,
+"updated": "2026-12-08"
 },
 "CMCSA": {
 "industry": "Telecom Services",
 "name": "Comcast Corporation",
 "sector": "Communication Services",
-"shares": 3539192198,
-"updated": "2026-10-22"
+"shares": 3541561960,
+"updated": "2026-12-08"
 },
 "CME": {
 "industry": "Financial Data & Stock Exchanges",
 "name": "CME Group Inc.",
 "sector": "Financial Services",
-"shares": 359576125,
-"updated": "2026-10-22"
+"shares": 357930746,
+"updated": "2026-12-08"
 },
 "CMG": {
 "industry": "Restaurants",
 "name": "Chipotle Mexican Grill, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 1265418000,
-"updated": "2026-10-22"
+"shares": 1264975000,
+"updated": "2026-12-08"
 },
 "CMI": {
 "industry": "Specialty Industrial Machinery",
 "name": "Cummins Inc.",
 "sector": "Industrials",
-"shares": 137664487,
-"updated": "2026-10-22"
+"shares": 137000000,
+"updated": "2026-12-08"
 },
 "CMS": {
 "industry": "Utilities - Regulated Electric",
 "name": "CMS Energy Corporation",
 "sector": "Utilities",
-"shares": 313577136,
-"updated": "2026-10-22"
+"shares": 313625618,
+"updated": "2026-12-08"
 },
 "CNC": {
 "industry": "Healthcare Plans",
 "name": "Centene Corporation",
 "sector": "Healthcare",
-"shares": 493995000,
-"updated": "2026-10-22"
+"shares": 495068000,
+"updated": "2026-12-08"
 },
 "CNP": {
 "industry": "Utilities - Regulated Electric",
 "name": "CenterPoint Energy, Inc (Holdin",
 "sector": "Utilities",
-"shares": 658720288,
-"updated": "2026-10-22"
+"shares": 662879606,
+"updated": "2026-12-08"
 },
 "COF": {
 "industry": "Credit Services",
 "name": "Capital One Financial Corporati",
 "sector": "Financial Services",
-"shares": 613484836,
-"updated": "2026-10-22"
+"shares": 601533153,
+"updated": "2026-12-08"
 },
 "COHR": {
 "industry": "Scientific & Technical Instruments",
 "name": "Coherent Corp.",
 "sector": "Technology",
-"shares": 196931166,
-"updated": "2026-10-22"
+"shares": 196958669,
+"updated": "2026-12-08"
 },
 "COIN": {
 "industry": "Financial Data & Stock Exchanges",
 "name": "Coinbase Global, Inc.",
 "sector": "Financial Services",
-"shares": 222803032,
-"updated": "2026-10-22"
+"shares": 223729527,
+"updated": "2026-12-08"
 },
 "COO": {
 "industry": "Medical Instruments & Supplies",
 "name": "The Cooper Companies, Inc.",
 "sector": "Healthcare",
 "shares": 190155294,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "COP": {
 "industry": "Oil & Gas E&P",
 "name": "ConocoPhillips",
 "sector": "Energy",
-"shares": 1201337479,
-"updated": "2026-10-22"
+"shares": 1182335057,
+"updated": "2026-12-08"
 },
 "COR": {
 "industry": "Medical Distribution",
 "name": "Cencora, Inc.",
 "sector": "Healthcare",
-"shares": 190827165,
-"updated": "2026-10-22"
+"shares": 190379777,
+"updated": "2026-12-08"
 },
 "COST": {
 "industry": "Discount Stores",
 "name": "Costco Wholesale Corporation",
 "sector": "Consumer Defensive",
 "shares": 443129349,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "CPAY": {
 "industry": "Software - Infrastructure",
 "name": "Corpay, Inc.",
 "sector": "Technology",
-"shares": 65659599,
-"updated": "2026-10-22"
+"shares": 63971827,
+"updated": "2026-12-08"
 },
 "CPRT": {
 "industry": "Specialty Business Services",
 "name": "Copart, Inc.",
 "sector": "Industrials",
-"shares": 926330452,
-"updated": "2026-10-22"
+"shares": 926378016,
+"updated": "2026-12-08"
 },
 "CPT": {
 "industry": "REIT - Residential",
 "name": "Camden Property Trust",
 "sector": "Real Estate",
-"shares": 115732578,
-"updated": "2026-10-22"
+"shares": 100069681,
+"updated": "2026-12-08"
 },
 "CRH": {
 "industry": "Building Materials",
 "name": "CRH PLC",
 "sector": "Basic Materials",
-"shares": 665284511,
-"updated": "2026-10-22"
+"shares": 665230751,
+"updated": "2026-12-08"
 },
 "CRL": {
 "industry": "Diagnostics & Research",
 "name": "Charles River Laboratories Inte",
 "sector": "Healthcare",
-"shares": 48167730,
-"updated": "2026-10-22"
+"shares": 47917467,
+"updated": "2026-12-08"
 },
 "CRM": {
 "industry": "Software - Application",
 "name": "Salesforce, Inc.",
 "sector": "Technology",
-"shares": 823000000,
-"updated": "2026-10-22"
+"shares": 796000000,
+"updated": "2026-12-08"
 },
 "CRWD": {
 "industry": "Software - Infrastructure",
 "name": "CrowdStrike Holdings, Inc.",
 "sector": "Technology",
-"shares": 1023934842,
-"updated": "2026-10-22"
+"shares": 1030596521,
+"updated": "2026-12-08"
 },
 "CSCO": {
 "industry": "Communication Equipment",
 "name": "Cisco Systems, Inc.",
 "sector": "Technology",
-"shares": 3942586873,
-"updated": "2026-10-22"
+"shares": 3942448184,
+"updated": "2026-12-08"
 },
 "CSGP": {
 "industry": "Real Estate Services",
 "name": "CoStar Group, Inc.",
 "sector": "Real Estate",
-"shares": 405197588,
-"updated": "2026-10-22"
+"shares": 402337328,
+"updated": "2026-12-08"
 },
 "CSX": {
 "industry": "Railroads",
 "name": "CSX Corporation",
 "sector": "Industrials",
-"shares": 1852474917,
-"updated": "2026-10-22"
+"shares": 1843398210,
+"updated": "2026-12-08"
 },
 "CTAS": {
 "industry": "Specialty Business Services",
 "name": "Cintas Corporation",
 "sector": "Industrials",
 "shares": 397075093,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "CTSH": {
 "industry": "Information Technology Services",
 "name": "Cognizant Technology Solutions ",
 "sector": "Technology",
-"shares": 450444209,
-"updated": "2026-10-22"
+"shares": 447030425,
+"updated": "2026-12-08"
 },
 "CVNA": {
 "industry": "Auto & Truck Dealerships",
 "name": "Carvana Co.",
 "sector": "Consumer Cyclical",
-"shares": 719916415,
-"updated": "2026-10-22"
+"shares": 722713745,
+"updated": "2026-12-08"
 },
 "CVS": {
 "industry": "Healthcare Plans",
 "name": "CVS Health Corporation",
 "sector": "Healthcare",
-"shares": 1278970369,
-"updated": "2026-10-22"
+"shares": 1279474188,
+"updated": "2026-12-08"
 },
 "CVX": {
 "industry": "Oil & Gas Integrated",
 "name": "Chevron Corporation",
 "sector": "Energy",
-"shares": 1961603274,
-"updated": "2026-10-22"
+"shares": 1951253686,
+"updated": "2026-12-08"
 },
 "D": {
 "industry": "Utilities - Regulated Electric",
 "name": "Dominion Energy, Inc.",
 "sector": "Utilities",
-"shares": 879525949,
-"updated": "2026-10-22"
+"shares": 879566078,
+"updated": "2026-12-08"
 },
 "DAL": {
 "industry": "Airlines",
 "name": "Delta Air Lines, Inc.",
 "sector": "Industrials",
 "shares": 657912380,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "DASH": {
 "industry": "Internet Retail",
 "name": "DoorDash, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 409082893,
-"updated": "2026-10-22"
+"shares": 411998576,
+"updated": "2026-12-08"
 },
 "DD": {
 "industry": "Specialty Chemicals",
 "name": "DuPont de Nemours, Inc.",
 "sector": "Basic Materials",
-"shares": 135042975,
-"updated": "2026-10-22"
+"shares": 132532338,
+"updated": "2026-12-08"
 },
 "DDOG": {
 "industry": "Software - Application",
 "name": "Datadog, Inc.",
 "sector": "Technology",
-"shares": 334904614,
-"updated": "2026-10-22"
+"shares": 337307033,
+"updated": "2026-12-08"
 },
 "DE": {
 "industry": "Farm & Heavy Construction Machinery",
 "name": "Deere & Company",
 "sector": "Industrials",
 "shares": 269625412,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "DECK": {
 "industry": "Footwear & Accessories",
 "name": "Deckers Outdoor Corporation",
 "sector": "Consumer Cyclical",
-"shares": 136181857,
-"updated": "2026-10-22"
+"shares": 133479987,
+"updated": "2026-12-08"
 },
 "DELL": {
 "industry": "Computer Hardware",
 "name": "Dell Technologies Inc.",
 "sector": "Technology",
 "shares": 315433188,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "DG": {
 "industry": "Discount Stores",
 "name": "Dollar General Corporation",
 "sector": "Consumer Defensive",
-"shares": 220616790,
-"updated": "2026-10-22"
+"shares": 218388799,
+"updated": "2026-12-08"
 },
 "DGX": {
 "industry": "Diagnostics & Research",
 "name": "Quest Diagnostics Incorporated",
 "sector": "Healthcare",
-"shares": 110373360,
-"updated": "2026-10-22"
+"shares": 110019073,
+"updated": "2026-12-08"
 },
 "DHI": {
 "industry": "Residential Construction",
 "name": "D.R. Horton, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 279701267,
-"updated": "2026-10-22"
+"shares": 267595589,
+"updated": "2026-12-08"
 },
 "DHR": {
 "industry": "Diagnostics & Research",
 "name": "Danaher Corporation",
 "sector": "Healthcare",
-"shares": 702986054,
-"updated": "2026-10-22"
+"shares": 703530815,
+"updated": "2026-12-08"
 },
 "DIS": {
 "industry": "Entertainment",
 "name": "Walt Disney Company (The)",
 "sector": "Communication Services",
-"shares": 1726686902,
-"updated": "2026-10-22"
+"shares": 1708029668,
+"updated": "2026-12-08"
 },
 "DLR": {
 "industry": "REIT - Specialty",
 "name": "Digital Realty Trust, Inc.",
 "sector": "Real Estate",
-"shares": 370998727,
-"updated": "2026-10-22"
+"shares": 378325884,
+"updated": "2026-12-08"
 },
 "DLTR": {
 "industry": "Discount Stores",
 "name": "Dollar Tree, Inc.",
 "sector": "Consumer Defensive",
-"shares": 187630299,
-"updated": "2026-10-22"
+"shares": 185919516,
+"updated": "2026-12-08"
 },
 "DOC": {
 "industry": "REIT - Healthcare Facilities",
 "name": "Healthpeak Properties, Inc.",
 "sector": "Real Estate",
-"shares": 689527260,
-"updated": "2026-10-22"
+"shares": 689543752,
+"updated": "2026-12-08"
 },
 "DOV": {
 "industry": "Specialty Industrial Machinery",
 "name": "Dover Corporation",
 "sector": "Industrials",
-"shares": 134680225,
-"updated": "2026-10-22"
+"shares": 133007687,
+"updated": "2026-12-08"
 },
 "DOW": {
 "industry": "Chemicals",
 "name": "Dow Inc.",
 "sector": "Basic Materials",
-"shares": 722340711,
-"updated": "2026-10-22"
+"shares": 723881907,
+"updated": "2026-12-08"
 },
 "DPZ": {
 "industry": "Restaurants",
 "name": "Domino's Pizza Inc",
 "sector": "Consumer Cyclical",
 "shares": 32896056,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "DRI": {
 "industry": "Restaurants",
 "name": "Darden Restaurants, Inc.",
 "sector": "Consumer Cyclical",
 "shares": 113143224,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "DTE": {
 "industry": "Utilities - Regulated Electric",
 "name": "DTE Energy Company",
 "sector": "Utilities",
-"shares": 208088069,
-"updated": "2026-10-22"
+"shares": 208163081,
+"updated": "2026-12-08"
 },
 "DUK": {
 "industry": "Utilities - Regulated Electric",
 "name": "Duke Energy Corporation (Holdin",
 "sector": "Utilities",
-"shares": 779702193,
-"updated": "2026-10-22"
+"shares": 779708297,
+"updated": "2026-12-08"
 },
 "DVA": {
 "industry": "Medical Care Facilities",
 "name": "DaVita Inc.",
 "sector": "Healthcare",
-"shares": 63800000,
-"updated": "2026-10-22"
+"shares": 62900000,
+"updated": "2026-12-08"
 },
 "DVN": {
 "industry": "Oil & Gas E&P",
 "name": "Devon Energy Corporation",
 "sector": "Energy",
-"shares": 1100000000,
-"updated": "2026-10-22"
+"shares": 1139714310,
+"updated": "2026-12-08"
 },
 "DXCM": {
 "industry": "Medical Devices",
 "name": "DexCom, Inc.",
 "sector": "Healthcare",
-"shares": 377360765,
-"updated": "2026-10-22"
+"shares": 372950922,
+"updated": "2026-12-08"
 },
 "EBAY": {
 "industry": "Internet Retail",
 "name": "eBay Inc.",
 "sector": "Consumer Cyclical",
-"shares": 445000000,
-"updated": "2026-10-22"
+"shares": 439000000,
+"updated": "2026-12-08"
 },
 "ECHO": {
 "industry": "Telecom Services",
 "name": "EchoStar Corporation",
 "sector": "Communication Services",
-"shares": 159467376,
-"updated": "2026-10-22"
+"shares": 159629687,
+"updated": "2026-12-08"
 },
 "ECL": {
 "industry": "Specialty Chemicals",
 "name": "Ecolab Inc.",
 "sector": "Basic Materials",
-"shares": 280328603,
-"updated": "2026-10-22"
+"shares": 280467785,
+"updated": "2026-12-08"
 },
 "ED": {
 "industry": "Utilities - Regulated Electric",
 "name": "Consolidated Edison, Inc.",
 "sector": "Utilities",
-"shares": 369828633,
-"updated": "2026-10-22"
+"shares": 371184015,
+"updated": "2026-12-08"
 },
 "EFX": {
 "industry": "Consulting Services",
 "name": "Equifax, Inc.",
 "sector": "Industrials",
-"shares": 117484896,
-"updated": "2026-10-22"
+"shares": 117017174,
+"updated": "2026-12-08"
 },
 "EG": {
 "industry": "Insurance - Reinsurance",
 "name": "Everest Group, Ltd.",
 "sector": "Financial Services",
-"shares": 38342734,
-"updated": "2026-10-22"
+"shares": 37042996,
+"updated": "2026-12-08"
 },
 "EIX": {
 "industry": "Utilities - Regulated Electric",
 "name": "Edison International",
 "sector": "Utilities",
-"shares": 384813979,
-"updated": "2026-10-22"
+"shares": 384787221,
+"updated": "2026-12-08"
 },
 "EL": {
 "industry": "Household & Personal Products",
 "name": "Estee Lauder Companies, Inc. (T",
 "sector": "Consumer Defensive",
-"shares": 247815431,
-"updated": "2026-10-22"
+"shares": 247823116,
+"updated": "2026-12-08"
 },
 "ELV": {
 "industry": "Healthcare Plans",
 "name": "Elevance Health, Inc.",
 "sector": "Healthcare",
-"shares": 216869290,
-"updated": "2026-10-22"
+"shares": 216055891,
+"updated": "2026-12-08"
 },
 "EME": {
 "industry": "Engineering & Construction",
 "name": "EMCOR Group, Inc.",
 "sector": "Industrials",
-"shares": 44109901,
-"updated": "2026-10-22"
+"shares": 43782004,
+"updated": "2026-12-08"
 },
 "EMR": {
 "industry": "Specialty Industrial Machinery",
 "name": "Emerson Electric Company",
 "sector": "Industrials",
-"shares": 557800000,
-"updated": "2026-10-22"
+"shares": 548600000,
+"updated": "2026-12-08"
 },
 "EOG": {
 "industry": "Oil & Gas E&P",
 "name": "EOG Resources, Inc.",
 "sector": "Energy",
-"shares": 524529176,
-"updated": "2026-10-22"
+"shares": 518484224,
+"updated": "2026-12-08"
 },
 "EQIX": {
 "industry": "REIT - Specialty",
 "name": "Equinix, Inc.",
 "sector": "Real Estate",
-"shares": 98671686,
-"updated": "2026-10-22"
+"shares": 98988318,
+"updated": "2026-12-08"
 },
 "EQT": {
 "industry": "Oil & Gas E&P",
 "name": "EQT Corporation",
 "sector": "Energy",
-"shares": 625516000,
-"updated": "2026-10-22"
+"shares": 625549428,
+"updated": "2026-12-08"
 },
 "ERIE": {
 "industry": "Insurance Brokers",
 "name": "Erie Indemnity Company",
 "sector": "Financial Services",
 "shares": 46189068,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "ES": {
 "industry": "Utilities - Regulated Electric",
 "name": "Eversource Energy (D/B/A)",
 "sector": "Utilities",
 "shares": 376674754,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "ESS": {
 "industry": "REIT - Residential",
 "name": "Essex Property Trust, Inc.",
 "sector": "Real Estate",
-"shares": 64268439,
-"updated": "2026-10-22"
+"shares": 64337514,
+"updated": "2026-12-08"
 },
 "ETN": {
 "industry": "Specialty Industrial Machinery",
 "name": "Eaton Corporation, PLC",
 "sector": "Industrials",
-"shares": 388400000,
-"updated": "2026-10-22"
+"shares": 388500000,
+"updated": "2026-12-08"
 },
 "ETR": {
 "industry": "Utilities - Regulated Electric",
 "name": "Entergy Corporation",
 "sector": "Utilities",
-"shares": 477777482,
-"updated": "2026-10-22"
+"shares": 477827121,
+"updated": "2026-12-08"
 },
 "EVRG": {
 "industry": "Utilities - Regulated Electric",
 "name": "Evergy, Inc.",
 "sector": "Utilities",
-"shares": 230567172,
-"updated": "2026-10-22"
+"shares": 234496657,
+"updated": "2026-12-08"
 },
 "EW": {
 "industry": "Medical Devices",
 "name": "Edwards Lifesciences Corporatio",
 "sector": "Healthcare",
-"shares": 576400000,
-"updated": "2026-10-22"
+"shares": 575000000,
+"updated": "2026-12-08"
 },
 "EXC": {
 "industry": "Utilities - Regulated Electric",
 "name": "Exelon Corporation",
 "sector": "Utilities",
-"shares": 1030253967,
-"updated": "2026-10-22"
+"shares": 1034896686,
+"updated": "2026-12-08"
 },
 "EXE": {
 "industry": "Oil & Gas E&P",
 "name": "Expand Energy Corporation",
 "sector": "Energy",
-"shares": 231503789,
-"updated": "2026-10-22"
+"shares": 230957348,
+"updated": "2026-12-08"
 },
 "EXPD": {
 "industry": "Integrated Freight & Logistics",
 "name": "Expeditors International of Was",
 "sector": "Industrials",
-"shares": 129990622,
-"updated": "2026-10-22"
+"shares": 129110669,
+"updated": "2026-12-08"
 },
 "EXPE": {
 "industry": "Travel Services",
 "name": "Expedia Group, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 114498625,
-"updated": "2026-10-22"
+"shares": 113050852,
+"updated": "2026-12-08"
 },
 "EXR": {
 "industry": "REIT - Industrial",
 "name": "Extra Space Storage Inc",
 "sector": "Real Estate",
-"shares": 211269558,
-"updated": "2026-10-22"
+"shares": 208719831,
+"updated": "2026-12-08"
 },
 "F": {
 "industry": "Auto Manufacturers",
 "name": "Ford Motor Company",
 "sector": "Consumer Cyclical",
-"shares": 3916743591,
-"updated": "2026-10-22"
+"shares": 3922365390,
+"updated": "2026-12-08"
 },
 "FANG": {
 "industry": "Oil & Gas E&P",
 "name": "Diamondback Energy, Inc.",
 "sector": "Energy",
-"shares": 280019792,
-"updated": "2026-10-22"
+"shares": 279167841,
+"updated": "2026-12-08"
 },
 "FAST": {
 "industry": "Industrial Distribution",
 "name": "Fastenal Company",
 "sector": "Industrials",
-"shares": 1147497573,
-"updated": "2026-10-22"
+"shares": 1147301488,
+"updated": "2026-12-08"
 },
 "FCX": {
 "industry": "Copper",
 "name": "Freeport-McMoRan, Inc.",
 "sector": "Basic Materials",
-"shares": 1436017523,
-"updated": "2026-10-22"
+"shares": 1434936034,
+"updated": "2026-12-08"
 },
 "FDS": {
 "industry": "Financial Data & Stock Exchanges",
 "name": "FactSet Research Systems Inc.",
 "sector": "Financial Services",
-"shares": 35565543,
-"updated": "2026-10-22"
+"shares": 35255660,
+"updated": "2026-12-08"
 },
 "FDX": {
 "industry": "Integrated Freight & Logistics",
 "name": "FedEx Corporation",
 "sector": "Industrials",
-"shares": 236670435,
-"updated": "2026-10-22"
+"shares": 234199353,
+"updated": "2026-12-08"
 },
 "FDXF": {
 "industry": "Integrated Freight & Logistics",
 "name": "FedEx Freight Holding Company, ",
 "sector": "Industrials",
-"shares": 149518133,
-"updated": "2026-10-22"
+"shares": 149521266,
+"updated": "2026-12-08"
 },
 "FE": {
 "industry": "Utilities - Regulated Electric",
 "name": "FirstEnergy Corp.",
 "sector": "Utilities",
-"shares": 578639932,
-"updated": "2026-10-22"
+"shares": 585227789,
+"updated": "2026-12-08"
 },
 "FERG": {
 "industry": "Industrial Distribution",
 "name": "Ferguson Enterprises Inc.",
 "sector": "Industrials",
-"shares": 193452717,
-"updated": "2026-10-22"
+"shares": 193648602,
+"updated": "2026-12-08"
 },
 "FFIV": {
 "industry": "Software - Infrastructure",
 "name": "F5, Inc.",
 "sector": "Technology",
-"shares": 56627182,
-"updated": "2026-10-22"
+"shares": 56936090,
+"updated": "2026-12-08"
 },
 "FICO": {
 "industry": "Software - Application",
 "name": "Fair Isaac Corporation",
 "sector": "Technology",
-"shares": 21597635,
-"updated": "2026-10-22"
+"shares": 21380929,
+"updated": "2026-12-08"
 },
 "FIS": {
 "industry": "Information Technology Services",
 "name": "Fidelity National Information S",
 "sector": "Technology",
-"shares": 515705917,
-"updated": "2026-10-22"
+"shares": 515470244,
+"updated": "2026-12-08"
 },
 "FISV": {
 "industry": null,
 "name": "Fiserv, Inc.",
 "sector": null,
-"shares": 531766721,
-"updated": "2026-10-22"
+"shares": 532047720,
+"updated": "2026-12-08"
 },
 "FITB": {
 "industry": "Banks - Regional",
 "name": "Fifth Third Bancorp",
 "sector": "Financial Services",
-"shares": 906892564,
-"updated": "2026-10-22"
+"shares": 903645765,
+"updated": "2026-12-08"
 },
 "FIX": {
 "industry": "Engineering & Construction",
 "name": "Comfort Systems USA, Inc.",
 "sector": "Industrials",
-"shares": 35194329,
-"updated": "2026-10-22"
+"shares": 34985904,
+"updated": "2026-12-08"
 },
 "FLEX": {
 "industry": "Electronic Components",
 "name": "Flex Ltd.",
 "sector": "Technology",
-"shares": 369460443,
-"updated": "2026-10-22"
+"shares": 369460804,
+"updated": "2026-12-08"
 },
 "FOX": {
 "industry": "Entertainment",
 "name": "Fox Corporation",
 "sector": "Communication Services",
 "shares": 220248764,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "FOXA": {
 "industry": "Entertainment",
 "name": "Fox Corporation",
 "sector": "Communication Services",
-"shares": 201424858,
-"updated": "2026-10-22"
+"shares": 347657035,
+"updated": "2026-12-08"
 },
 "FRT": {
 "industry": "REIT - Retail",
 "name": "Federal Realty Investment Trust",
 "sector": "Real Estate",
-"shares": 86889133,
-"updated": "2026-10-22"
+"shares": 86021559,
+"updated": "2026-12-08"
 },
 "FSLR": {
 "industry": "Solar",
 "name": "First Solar, Inc.",
 "sector": "Technology",
-"shares": 107469788,
-"updated": "2026-10-22"
+"shares": 107481151,
+"updated": "2026-12-08"
 },
 "FTNT": {
 "industry": "Software - Infrastructure",
 "name": "Fortinet, Inc.",
 "sector": "Technology",
-"shares": 733713653,
-"updated": "2026-10-22"
+"shares": 734709741,
+"updated": "2026-12-08"
 },
 "FTV": {
 "industry": "Scientific & Technical Instruments",
 "name": "Fortive Corporation",
 "sector": "Technology",
-"shares": 302017052,
-"updated": "2026-10-22"
+"shares": 297644456,
+"updated": "2026-12-08"
 },
 "GD": {
 "industry": "Aerospace & Defense",
 "name": "General Dynamics Corporation",
 "sector": "Industrials",
-"shares": 270557195,
-"updated": "2026-10-22"
+"shares": 270223709,
+"updated": "2026-12-08"
 },
 "GDDY": {
 "industry": "Software - Infrastructure",
 "name": "GoDaddy Inc.",
 "sector": "Technology",
-"shares": 126647704,
-"updated": "2026-10-22"
+"shares": 121274701,
+"updated": "2026-12-08"
 },
 "GE": {
 "industry": "Aerospace & Defense",
 "name": "GE Aerospace",
 "sector": "Industrials",
-"shares": 1037562513,
-"updated": "2026-10-22"
+"shares": 1033351921,
+"updated": "2026-12-08"
 },
 "GEHC": {
 "industry": "Medical Devices",
 "name": "GE HealthCare Technologies Inc.",
 "sector": "Healthcare",
-"shares": 451686252,
-"updated": "2026-10-22"
+"shares": 452137831,
+"updated": "2026-12-08"
 },
 "GEN": {
 "industry": "Software - Infrastructure",
 "name": "Gen Digital Inc.",
 "sector": "Technology",
-"shares": 598587032,
-"updated": "2026-10-22"
+"shares": 593276080,
+"updated": "2026-12-08"
 },
 "GEV": {
 "industry": "Specialty Industrial Machinery",
 "name": "GE Vernova Inc.",
 "sector": "Industrials",
-"shares": 266333581,
-"updated": "2026-10-22"
+"shares": 264677066,
+"updated": "2026-12-08"
 },
 "GILD": {
 "industry": "Drug Manufacturers - General",
 "name": "Gilead Sciences, Inc.",
 "sector": "Healthcare",
-"shares": 1239955155,
-"updated": "2026-10-22"
+"shares": 1240338614,
+"updated": "2026-12-08"
 },
 "GIS": {
 "industry": "Packaged Foods",
 "name": "General Mills, Inc.",
 "sector": "Consumer Defensive",
 "shares": 534687144,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "GL": {
 "industry": "Insurance - Life",
 "name": "Globe Life Inc.",
 "sector": "Financial Services",
-"shares": 76849447,
-"updated": "2026-10-22"
+"shares": 75439736,
+"updated": "2026-12-08"
 },
 "GLW": {
 "industry": "Electronic Components",
 "name": "Corning Incorporated",
 "sector": "Technology",
-"shares": 861388331,
-"updated": "2026-10-22"
+"shares": 861401106,
+"updated": "2026-12-08"
 },
 "GM": {
 "industry": "Auto Manufacturers",
 "name": "General Motors Company",
 "sector": "Consumer Cyclical",
-"shares": 877451541,
-"updated": "2026-10-22"
+"shares": 843549423,
+"updated": "2026-12-08"
 },
 "GNRC": {
 "industry": "Specialty Industrial Machinery",
 "name": "Generac Holdlings Inc.",
 "sector": "Industrials",
-"shares": 59063935,
-"updated": "2026-10-22"
+"shares": 58988982,
+"updated": "2026-12-08"
 },
 "GOOG": {
 "industry": "Internet Content & Information",
 "name": "Alphabet Inc.",
 "sector": "Communication Services",
-"shares": 5527000000,
-"updated": "2026-10-22"
+"shares": 5579000000,
+"updated": "2026-12-08"
 },
 "GOOGL": {
 "industry": "Internet Content & Information",
 "name": "Alphabet Inc.",
 "sector": "Communication Services",
-"shares": 5867155790,
-"updated": "2026-10-22"
+"shares": 5888000000,
+"updated": "2026-12-08"
 },
 "GPC": {
 "industry": "Auto Parts",
 "name": "Genuine Parts Company",
 "sector": "Consumer Cyclical",
-"shares": 137859758,
-"updated": "2026-10-22"
+"shares": 137864682,
+"updated": "2026-12-08"
 },
 "GPN": {
 "industry": "Specialty Business Services",
 "name": "Global Payments Inc.",
 "sector": "Industrials",
-"shares": 264618390,
-"updated": "2026-10-22"
+"shares": 264635810,
+"updated": "2026-12-08"
 },
 "GRMN": {
 "industry": "Scientific & Technical Instruments",
 "name": "Garmin Ltd.",
 "sector": "Technology",
-"shares": 192852536,
-"updated": "2026-10-22"
+"shares": 192695298,
+"updated": "2026-12-08"
 },
 "GS": {
 "industry": "Capital Markets",
 "name": "Goldman Sachs Group, Inc. (The)",
 "sector": "Financial Services",
-"shares": 291171408,
-"updated": "2026-10-22"
+"shares": 288434583,
+"updated": "2026-12-08"
 },
 "GWW": {
 "industry": "Industrial Distribution",
 "name": "W.W. Grainger, Inc.",
 "sector": "Industrials",
-"shares": 47100942,
-"updated": "2026-10-22"
+"shares": 46814148,
+"updated": "2026-12-08"
 },
 "HAL": {
 "industry": "Oil & Gas Equipment & Services",
 "name": "Halliburton Company",
 "sector": "Energy",
-"shares": 833130367,
-"updated": "2026-10-22"
+"shares": 827126342,
+"updated": "2026-12-08"
 },
 "HAS": {
 "industry": "Leisure",
 "name": "Hasbro, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 141044467,
-"updated": "2026-10-22"
+"shares": 139862589,
+"updated": "2026-12-08"
 },
 "HBAN": {
 "industry": "Banks - Regional",
 "name": "Huntington Bancshares Incorpora",
 "sector": "Financial Services",
-"shares": 2020414826,
-"updated": "2026-10-22"
+"shares": 2015387251,
+"updated": "2026-12-08"
 },
 "HCA": {
 "industry": "Medical Care Facilities",
 "name": "HCA Healthcare, Inc.",
 "sector": "Healthcare",
-"shares": 216501500,
-"updated": "2026-10-22"
+"shares": 208892500,
+"updated": "2026-12-08"
 },
 "HD": {
 "industry": "Home Improvement Retail",
 "name": "Home Depot, Inc. (The)",
 "sector": "Consumer Cyclical",
-"shares": 997689626,
-"updated": "2026-10-22"
+"shares": 997852247,
+"updated": "2026-12-08"
 },
 "HIG": {
 "industry": "Insurance - Diversified",
 "name": "The Hartford Insurance Group, I",
 "sector": "Financial Services",
-"shares": 270872002,
-"updated": "2026-10-22"
+"shares": 267413397,
+"updated": "2026-12-08"
 },
 "HII": {
 "industry": "Aerospace & Defense",
 "name": "Huntington Ingalls Industries, ",
 "sector": "Industrials",
-"shares": 39404598,
-"updated": "2026-10-22"
+"shares": 39406060,
+"updated": "2026-12-08"
 },
 "HLT": {
 "industry": "Lodging",
 "name": "Hilton Worldwide Holdings Inc.",
 "sector": "Consumer Cyclical",
-"shares": 225064910,
-"updated": "2026-10-22"
+"shares": 222504355,
+"updated": "2026-12-08"
 },
 "HON": {
 "industry": "Conglomerates",
 "name": "Honeywell International Inc.",
 "sector": "Industrials",
-"shares": 316940010,
-"updated": "2026-10-22"
+"shares": 317358518,
+"updated": "2026-12-08"
 },
 "HONA": {
 "industry": "Aerospace & Defense",
 "name": "Honeywell Aerospace Inc.",
 "sector": "Industrials",
-"shares": 316952725,
-"updated": "2026-10-22"
+"shares": 317031836,
+"updated": "2026-12-08"
 },
 "HOOD": {
 "industry": "Capital Markets",
 "name": "Robinhood Markets, Inc.",
 "sector": "Financial Services",
-"shares": 790630234,
-"updated": "2026-10-22"
+"shares": 793425151,
+"updated": "2026-12-08"
 },
 "HPE": {
 "industry": "Communication Equipment",
 "name": "Hewlett Packard Enterprise Comp",
 "sector": "Technology",
-"shares": 1327464779,
-"updated": "2026-10-22"
+"shares": 1316000000,
+"updated": "2026-12-08"
 },
 "HPQ": {
 "industry": "Computer Hardware",
 "name": "HP Inc.",
 "sector": "Technology",
 "shares": 901790969,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "HRL": {
 "industry": "Packaged Foods",
 "name": "Hormel Foods Corporation",
 "sector": "Consumer Defensive",
-"shares": 550350800,
-"updated": "2026-10-22"
+"shares": 550380112,
+"updated": "2026-12-08"
 },
 "HSIC": {
 "industry": "Medical Distribution",
 "name": "Henry Schein, Inc.",
 "sector": "Healthcare",
-"shares": 111446542,
-"updated": "2026-10-22"
+"shares": 110538542,
+"updated": "2026-12-08"
 },
 "HST": {
 "industry": "REIT - Hotel & Motel",
 "name": "Host Hotels & Resorts, Inc.",
 "sector": "Real Estate",
-"shares": 685124399,
-"updated": "2026-10-22"
+"shares": 685156063,
+"updated": "2026-12-08"
 },
 "HSY": {
 "industry": "Confectioners",
 "name": "The Hershey Company",
 "sector": "Consumer Defensive",
-"shares": 146312143,
-"updated": "2026-10-22"
+"shares": 146366875,
+"updated": "2026-12-08"
 },
 "HUBB": {
 "industry": "Electrical Equipment & Parts",
 "name": "Hubbell Inc",
 "sector": "Industrials",
-"shares": 52832571,
-"updated": "2026-10-22"
+"shares": 52835035,
+"updated": "2026-12-08"
 },
 "HUM": {
 "industry": "Healthcare Plans",
 "name": "Humana Inc.",
 "sector": "Healthcare",
-"shares": 120080308,
-"updated": "2026-10-22"
+"shares": 120103250,
+"updated": "2026-12-08"
 },
 "HWM": {
 "industry": "Aerospace & Defense",
 "name": "Howmet Aerospace Inc.",
 "sector": "Industrials",
-"shares": 398801399,
-"updated": "2026-10-22"
+"shares": 397660490,
+"updated": "2026-12-08"
 },
 "IBKR": {
 "industry": "Capital Markets",
 "name": "Interactive Brokers Group, Inc.",
 "sector": "Financial Services",
-"shares": 453077771,
-"updated": "2026-10-22"
+"shares": 453103399,
+"updated": "2026-12-08"
 },
 "IBM": {
 "industry": "Information Technology Services",
 "name": "International Business Machines",
 "sector": "Technology",
-"shares": 942134390,
-"updated": "2026-10-22"
+"shares": 945120805,
+"updated": "2026-12-08"
 },
 "ICE": {
 "industry": "Financial Data & Stock Exchanges",
 "name": "Intercontinental Exchange Inc.",
 "sector": "Financial Services",
-"shares": 561394487,
-"updated": "2026-10-22"
+"shares": 558858412,
+"updated": "2026-12-08"
 },
 "IDXX": {
 "industry": "Diagnostics & Research",
 "name": "IDEXX Laboratories, Inc.",
 "sector": "Healthcare",
-"shares": 78781116,
-"updated": "2026-10-22"
+"shares": 78786265,
+"updated": "2026-12-08"
 },
 "IEX": {
 "industry": "Specialty Industrial Machinery",
 "name": "IDEX Corporation",
 "sector": "Industrials",
-"shares": 73719896,
-"updated": "2026-10-22"
+"shares": 73452801,
+"updated": "2026-12-08"
 },
 "IFF": {
 "industry": "Specialty Chemicals",
 "name": "International Flavors & Fragran",
 "sector": "Basic Materials",
-"shares": 255149963,
-"updated": "2026-10-22"
+"shares": 250391293,
+"updated": "2026-12-08"
 },
 "ILMN": {
 "industry": "Diagnostics & Research",
@@ -1704,722 +1697,722 @@
 "industry": "Biotechnology",
 "name": "Incyte Corporation",
 "sector": "Healthcare",
-"shares": 202697746,
-"updated": "2026-10-22"
+"shares": 203832492,
+"updated": "2026-12-08"
 },
 "INTC": {
 "industry": "Semiconductors",
 "name": "Intel Corporation",
 "sector": "Technology",
-"shares": 5286105262,
-"updated": "2026-10-22"
+"shares": 5315000000,
+"updated": "2026-12-08"
 },
 "INTU": {
 "industry": "Software - Application",
 "name": "Intuit Inc.",
 "sector": "Technology",
-"shares": 267236000,
-"updated": "2026-10-22"
+"shares": 263469358,
+"updated": "2026-12-08"
 },
 "INVH": {
 "industry": "REIT - Residential",
 "name": "Invitation Homes Inc.",
 "sector": "Real Estate",
-"shares": 590623226,
-"updated": "2026-10-22"
+"shares": 576154556,
+"updated": "2026-12-08"
 },
 "IP": {
 "industry": "Packaging & Containers",
 "name": "International Paper Company",
 "sector": "Consumer Cyclical",
-"shares": 529569895,
-"updated": "2026-10-22"
+"shares": 529602540,
+"updated": "2026-12-08"
 },
 "IQV": {
 "industry": "Diagnostics & Research",
 "name": "IQVIA Holdings, Inc.",
 "sector": "Healthcare",
-"shares": 164600000,
-"updated": "2026-10-22"
+"shares": 164800000,
+"updated": "2026-12-08"
 },
 "IR": {
 "industry": "Specialty Industrial Machinery",
 "name": "Ingersoll Rand Inc.",
 "sector": "Industrials",
-"shares": 387999429,
-"updated": "2026-10-22"
+"shares": 384019778,
+"updated": "2026-12-08"
 },
 "IRM": {
 "industry": "REIT - Specialty",
 "name": "Iron Mountain Incorporated (Del",
 "sector": "Real Estate",
-"shares": 297702812,
-"updated": "2026-10-22"
+"shares": 297833786,
+"updated": "2026-12-08"
 },
 "ISRG": {
 "industry": "Medical Instruments & Supplies",
 "name": "Intuitive Surgical, Inc.",
 "sector": "Healthcare",
-"shares": 353278038,
-"updated": "2026-10-22"
+"shares": 346643718,
+"updated": "2026-12-08"
 },
 "IT": {
 "industry": "Information Technology Services",
 "name": "Gartner, Inc.",
 "sector": "Technology",
-"shares": 63148976,
-"updated": "2026-10-22"
+"shares": 63081351,
+"updated": "2026-12-08"
 },
 "ITW": {
 "industry": "Specialty Industrial Machinery",
 "name": "Illinois Tool Works Inc.",
 "sector": "Industrials",
-"shares": 284800000,
-"updated": "2026-10-22"
+"shares": 284200000,
+"updated": "2026-12-08"
 },
 "IVZ": {
 "industry": "Asset Management",
 "name": "Invesco Ltd",
 "sector": "Financial Services",
-"shares": 441499780,
-"updated": "2026-10-22"
+"shares": 439528938,
+"updated": "2026-12-08"
 },
 "J": {
 "industry": "Engineering & Construction",
 "name": "Jacobs Solutions Inc.",
 "sector": "Industrials",
-"shares": 117038611,
-"updated": "2026-10-22"
+"shares": 116151741,
+"updated": "2026-12-08"
 },
 "JBHT": {
 "industry": "Integrated Freight & Logistics",
 "name": "J.B. Hunt Transport Services, I",
 "sector": "Industrials",
-"shares": 93914939,
-"updated": "2026-10-22"
+"shares": 93218722,
+"updated": "2026-12-08"
 },
 "JBL": {
 "industry": "Electronic Components",
 "name": "Jabil Inc.",
 "sector": "Technology",
-"shares": 104787089,
-"updated": "2026-10-22"
+"shares": 102974470,
+"updated": "2026-12-08"
 },
 "JCI": {
 "industry": "Building Products & Equipment",
 "name": "Johnson Controls International ",
 "sector": "Industrials",
-"shares": 605741470,
-"updated": "2026-10-22"
+"shares": 600199736,
+"updated": "2026-12-08"
 },
 "JKHY": {
 "industry": "Information Technology Services",
 "name": "Jack Henry & Associates, Inc.",
 "sector": "Technology",
-"shares": 70111999,
-"updated": "2026-10-22"
+"shares": 69618713,
+"updated": "2026-12-08"
 },
 "JNJ": {
 "industry": "Drug Manufacturers - General",
 "name": "Johnson & Johnson",
 "sector": "Healthcare",
-"shares": 2409898597,
-"updated": "2026-10-22"
+"shares": 2407310266,
+"updated": "2026-12-08"
 },
 "JPM": {
 "industry": "Banks - Diversified",
 "name": "JP Morgan Chase & Co.",
 "sector": "Financial Services",
-"shares": 2655600000,
-"updated": "2026-10-22"
+"shares": 2655609509,
+"updated": "2026-12-08"
 },
 "KDP": {
 "industry": "Beverages - Non-Alcoholic",
 "name": "Keurig Dr Pepper Inc.",
 "sector": "Consumer Defensive",
-"shares": 1360826038,
-"updated": "2026-10-22"
+"shares": 1427615017,
+"updated": "2026-12-08"
 },
 "KEY": {
 "industry": "Banks - Regional",
 "name": "KeyCorp",
 "sector": "Financial Services",
-"shares": 1067128554,
-"updated": "2026-10-22"
+"shares": 1055979769,
+"updated": "2026-12-08"
 },
 "KEYS": {
 "industry": "Scientific & Technical Instruments",
 "name": "Keysight Technologies Inc.",
 "sector": "Technology",
-"shares": 170244745,
-"updated": "2026-10-22"
+"shares": 169900000,
+"updated": "2026-12-08"
 },
 "KHC": {
 "industry": "Packaged Foods",
 "name": "The Kraft Heinz Company",
 "sector": "Consumer Defensive",
-"shares": 1185823758,
-"updated": "2026-10-22"
+"shares": 1183828946,
+"updated": "2026-12-08"
 },
 "KIM": {
 "industry": "REIT - Retail",
 "name": "Kimco Realty Corporation (HC)",
 "sector": "Real Estate",
-"shares": 670789373,
-"updated": "2026-10-22"
+"shares": 664488625,
+"updated": "2026-12-08"
 },
 "KKR": {
 "industry": "Asset Management",
 "name": "KKR & Co. Inc.",
 "sector": "Financial Services",
-"shares": 897635601,
-"updated": "2026-10-22"
+"shares": 892139534,
+"updated": "2026-12-08"
 },
 "KLAC": {
 "industry": "Semiconductor Equipment & Materials",
 "name": "KLA Corporation",
 "sector": "Technology",
-"shares": 1305006492,
-"updated": "2026-10-22"
+"shares": 1302962435,
+"updated": "2026-12-08"
 },
 "KMB": {
 "industry": "Household & Personal Products",
 "name": "Kimberly-Clark Corporation",
 "sector": "Consumer Defensive",
-"shares": 332579038,
-"updated": "2026-10-22"
+"shares": 613675314,
+"updated": "2026-12-08"
 },
 "KMI": {
 "industry": "Oil & Gas Midstream",
 "name": "Kinder Morgan, Inc.",
 "sector": "Energy",
-"shares": 2226802089,
-"updated": "2026-10-22"
+"shares": 2227715229,
+"updated": "2026-12-08"
 },
 "KO": {
 "industry": "Beverages - Non-Alcoholic",
 "name": "Coca-Cola Company (The)",
 "sector": "Consumer Defensive",
-"shares": 4302549243,
-"updated": "2026-10-22"
+"shares": 4301902335,
+"updated": "2026-12-08"
 },
 "KR": {
 "industry": "Grocery Stores",
 "name": "Kroger Company (The)",
 "sector": "Consumer Defensive",
-"shares": 590588700,
-"updated": "2026-10-22"
+"shares": 583000000,
+"updated": "2026-12-08"
 },
 "L": {
 "industry": "Insurance - Property & Casualty",
 "name": "Loews Corporation",
 "sector": "Financial Services",
-"shares": 204427720,
-"updated": "2026-10-22"
+"shares": 202225230,
+"updated": "2026-12-08"
 },
 "LDOS": {
 "industry": "Information Technology Services",
 "name": "Leidos Holdings, Inc.",
 "sector": "Technology",
-"shares": 125492209,
-"updated": "2026-10-22"
+"shares": 121994697,
+"updated": "2026-12-08"
 },
 "LEN": {
 "industry": "Residential Construction",
 "name": "Lennar Corporation",
 "sector": "Consumer Cyclical",
 "shares": 207876222,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "LH": {
 "industry": "Diagnostics & Research",
 "name": "Labcorp Holdings Inc.",
 "sector": "Healthcare",
-"shares": 81100000,
-"updated": "2026-10-22"
+"shares": 81200000,
+"updated": "2026-12-08"
 },
 "LHX": {
 "industry": "Aerospace & Defense",
 "name": "L3Harris Technologies, Inc.",
 "sector": "Industrials",
-"shares": 186214616,
-"updated": "2026-10-22"
+"shares": 186200733,
+"updated": "2026-12-08"
 },
 "LII": {
 "industry": "Building Products & Equipment",
 "name": "Lennox International, Inc.",
 "sector": "Industrials",
-"shares": 34560675,
-"updated": "2026-10-22"
+"shares": 34208431,
+"updated": "2026-12-08"
 },
 "LIN": {
 "industry": "Specialty Chemicals",
 "name": "Linde plc",
 "sector": "Basic Materials",
-"shares": 460980163,
-"updated": "2026-10-22"
+"shares": 459083779,
+"updated": "2026-12-08"
 },
 "LITE": {
 "industry": "Communication Equipment",
 "name": "Lumentum Holdings Inc.",
 "sector": "Technology",
-"shares": 90582856,
-"updated": "2026-10-22"
+"shares": 90684914,
+"updated": "2026-12-08"
 },
 "LLY": {
 "industry": "Drug Manufacturers - General",
 "name": "Eli Lilly and Company",
 "sector": "Healthcare",
-"shares": 891741406,
-"updated": "2026-10-22"
+"shares": 890745031,
+"updated": "2026-12-08"
 },
 "LMT": {
 "industry": "Aerospace & Defense",
 "name": "Lockheed Martin Corporation",
 "sector": "Industrials",
-"shares": 230790753,
-"updated": "2026-10-22"
+"shares": 231004640,
+"updated": "2026-12-08"
 },
 "LNT": {
 "industry": "Utilities - Regulated Electric",
 "name": "Alliant Energy Corporation",
 "sector": "Utilities",
-"shares": 259284699,
-"updated": "2026-10-22"
+"shares": 259361652,
+"updated": "2026-12-08"
 },
 "LOW": {
 "industry": "Home Improvement Retail",
 "name": "Lowe's Companies, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 561054019,
-"updated": "2026-10-22"
+"shares": 561047916,
+"updated": "2026-12-08"
 },
 "LRCX": {
 "industry": "Semiconductor Equipment & Materials",
 "name": "Lam Research Corporation",
 "sector": "Technology",
-"shares": 1251424362,
-"updated": "2026-10-22"
+"shares": 1249171000,
+"updated": "2026-12-08"
 },
 "LULU": {
 "industry": "Apparel Retail",
 "name": "lululemon athletica inc.",
 "sector": "Consumer Cyclical",
 "shares": 105594064,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "LUV": {
 "industry": "Airlines",
 "name": "Southwest Airlines Company",
 "sector": "Industrials",
-"shares": 489208201,
-"updated": "2026-10-22"
+"shares": 489602380,
+"updated": "2026-12-08"
 },
 "LVS": {
 "industry": "Resorts & Casinos",
 "name": "Las Vegas Sands Corp.",
 "sector": "Consumer Cyclical",
-"shares": 647701184,
-"updated": "2026-10-22"
+"shares": 626990133,
+"updated": "2026-12-08"
 },
 "LYB": {
 "industry": "Specialty Chemicals",
 "name": "LyondellBasell Industries NV",
 "sector": "Basic Materials",
-"shares": 323037952,
-"updated": "2026-10-22"
+"shares": 323242496,
+"updated": "2026-12-08"
 },
 "LYV": {
 "industry": "Entertainment",
 "name": "Live Nation Entertainment, Inc.",
 "sector": "Communication Services",
-"shares": 232959505,
-"updated": "2026-10-22"
+"shares": 235696543,
+"updated": "2026-12-08"
 },
 "MA": {
 "industry": "Credit Services",
 "name": "Mastercard Incorporated",
 "sector": "Financial Services",
-"shares": 869464115,
-"updated": "2026-10-22"
+"shares": 864657109,
+"updated": "2026-12-08"
 },
 "MAA": {
 "industry": "REIT - Residential",
 "name": "Mid-America Apartment Communiti",
 "sector": "Real Estate",
-"shares": 116021957,
-"updated": "2026-10-22"
+"shares": 115993211,
+"updated": "2026-12-08"
 },
 "MAR": {
 "industry": "Lodging",
 "name": "Marriott International",
 "sector": "Consumer Cyclical",
-"shares": 260766288,
-"updated": "2026-10-22"
+"shares": 257504397,
+"updated": "2026-12-08"
 },
 "MAS": {
 "industry": "Building Products & Equipment",
 "name": "Masco Corporation",
 "sector": "Industrials",
-"shares": 197187430,
-"updated": "2026-10-22"
+"shares": 192769103,
+"updated": "2026-12-08"
 },
 "MCD": {
 "industry": "Restaurants",
 "name": "McDonald's Corporation",
 "sector": "Consumer Cyclical",
-"shares": 707641531,
-"updated": "2026-10-22"
+"shares": 705784744,
+"updated": "2026-12-08"
 },
 "MCHP": {
 "industry": "Semiconductors",
 "name": "Microchip Technology Incorporat",
 "sector": "Technology",
-"shares": 543008691,
-"updated": "2026-10-22"
+"shares": 544223627,
+"updated": "2026-12-08"
 },
 "MCK": {
 "industry": "Medical Distribution",
 "name": "McKesson Corporation",
 "sector": "Healthcare",
-"shares": 116590363,
-"updated": "2026-10-22"
+"shares": 115456664,
+"updated": "2026-12-08"
 },
 "MCO": {
 "industry": "Financial Data & Stock Exchanges",
 "name": "Moody's Corporation",
 "sector": "Financial Services",
-"shares": 173180984,
-"updated": "2026-10-22"
+"shares": 172424082,
+"updated": "2026-12-08"
 },
 "MDLZ": {
 "industry": "Confectioners",
 "name": "Mondelez International, Inc.",
 "sector": "Consumer Defensive",
-"shares": 1276308057,
-"updated": "2026-10-22"
+"shares": 1265838379,
+"updated": "2026-12-08"
 },
 "MDT": {
 "industry": "Medical Devices",
 "name": "Medtronic plc.",
 "sector": "Healthcare",
-"shares": 1279137890,
-"updated": "2026-10-22"
+"shares": 1226395350,
+"updated": "2026-12-08"
 },
 "MET": {
 "industry": "Insurance - Life",
 "name": "MetLife, Inc.",
 "sector": "Financial Services",
-"shares": 635476927,
-"updated": "2026-10-22"
+"shares": 628442143,
+"updated": "2026-12-08"
 },
 "META": {
 "industry": "Internet Content & Information",
 "name": "Meta Platforms, Inc.",
 "sector": "Communication Services",
-"shares": 2205128509,
-"updated": "2026-10-22"
+"shares": 2214472367,
+"updated": "2026-12-08"
 },
 "MGM": {
 "industry": "Resorts & Casinos",
 "name": "MGM Resorts International",
 "sector": "Consumer Cyclical",
-"shares": 255851235,
-"updated": "2026-10-22"
+"shares": 253010547,
+"updated": "2026-12-08"
 },
 "MKC": {
 "industry": "Packaged Foods",
 "name": "McCormick & Company, Incorporat",
 "sector": "Consumer Defensive",
 "shares": 254541615,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "MLM": {
 "industry": "Building Materials",
 "name": "Martin Marietta Materials, Inc.",
 "sector": "Basic Materials",
-"shares": 71019382,
-"updated": "2026-10-22"
+"shares": 71118485,
+"updated": "2026-12-08"
 },
 "MMM": {
 "industry": "Conglomerates",
 "name": "3M Company",
 "sector": "Industrials",
-"shares": 515722417,
-"updated": "2026-10-22"
+"shares": 516729574,
+"updated": "2026-12-08"
 },
 "MNST": {
 "industry": "Beverages - Non-Alcoholic",
 "name": "Monster Beverage Corporation",
 "sector": "Consumer Defensive",
-"shares": 1959051764,
-"updated": "2026-10-22"
+"shares": 1957511922,
+"updated": "2026-12-08"
 },
 "MO": {
 "industry": "Tobacco",
 "name": "Altria Group, Inc.",
 "sector": "Consumer Defensive",
-"shares": 1669743926,
-"updated": "2026-10-22"
+"shares": 1663436915,
+"updated": "2026-12-08"
 },
 "MOS": {
 "industry": "Agricultural Inputs",
 "name": "Mosaic Company (The)",
 "sector": "Basic Materials",
-"shares": 317895646,
-"updated": "2026-10-22"
+"shares": 317903655,
+"updated": "2026-12-08"
 },
 "MPC": {
 "industry": "Oil & Gas Refining & Marketing",
 "name": "Marathon Petroleum Corporation",
 "sector": "Energy",
-"shares": 280824763,
-"updated": "2026-10-22"
+"shares": 272282280,
+"updated": "2026-12-08"
 },
 "MPWR": {
 "industry": "Semiconductors",
 "name": "Monolithic Power Systems, Inc.",
 "sector": "Technology",
-"shares": 49143000,
-"updated": "2026-10-22"
+"shares": 48768000,
+"updated": "2026-12-08"
 },
 "MRK": {
 "industry": "Drug Manufacturers - General",
 "name": "Merck & Company, Inc.",
 "sector": "Healthcare",
-"shares": 2467171638,
-"updated": "2026-10-22"
+"shares": 2465245688,
+"updated": "2026-12-08"
 },
 "MRNA": {
 "industry": "Biotechnology",
 "name": "Moderna, Inc.",
 "sector": "Healthcare",
-"shares": 399235889,
-"updated": "2026-10-22"
+"shares": 404620975,
+"updated": "2026-12-08"
 },
 "MRSH": {
 "industry": "Insurance Brokers",
 "name": "Marsh",
 "sector": "Financial Services",
-"shares": 477211268,
-"updated": "2026-10-22"
+"shares": 475514327,
+"updated": "2026-12-08"
 },
 "MRVL": {
 "industry": "Semiconductors",
 "name": "Marvell Technology, Inc.",
 "sector": "Technology",
-"shares": 876926613,
-"updated": "2026-10-22"
+"shares": 878200000,
+"updated": "2026-12-08"
 },
 "MS": {
 "industry": "Capital Markets",
 "name": "Morgan Stanley",
 "sector": "Financial Services",
-"shares": 1570566292,
-"updated": "2026-10-22"
+"shares": 1563043865,
+"updated": "2026-12-08"
 },
 "MSCI": {
 "industry": "Financial Data & Stock Exchanges",
 "name": "MSCI Inc.",
 "sector": "Financial Services",
-"shares": 72700000,
-"updated": "2026-10-22"
+"shares": 71500000,
+"updated": "2026-12-08"
 },
 "MSFT": {
 "industry": "Software - Infrastructure",
 "name": "Microsoft Corporation",
 "sector": "Technology",
-"shares": 7425545491,
-"updated": "2026-10-22"
+"shares": 7426194552,
+"updated": "2026-12-08"
 },
 "MSI": {
 "industry": "Communication Equipment",
 "name": "Motorola Solutions, Inc.",
 "sector": "Technology",
-"shares": 165493788,
-"updated": "2026-10-22"
+"shares": 165333940,
+"updated": "2026-12-08"
 },
 "MTB": {
 "industry": "Banks - Regional",
 "name": "M&T Bank Corporation",
 "sector": "Financial Services",
-"shares": 144416262,
-"updated": "2026-10-22"
+"shares": 143434433,
+"updated": "2026-12-08"
 },
 "MTD": {
 "industry": "Diagnostics & Research",
 "name": "Mettler-Toledo International, I",
 "sector": "Healthcare",
-"shares": 20036559,
-"updated": "2026-10-22"
+"shares": 19890405,
+"updated": "2026-12-08"
 },
 "MU": {
 "industry": "Semiconductors",
 "name": "Micron Technology, Inc.",
 "sector": "Technology",
-"shares": 1131423212,
-"updated": "2026-10-22"
+"shares": 1134934313,
+"updated": "2026-12-08"
 },
 "NCLH": {
 "industry": "Travel Services",
 "name": "Norwegian Cruise Line Holdings ",
 "sector": "Consumer Cyclical",
-"shares": 459187846,
-"updated": "2026-10-22"
+"shares": 459275445,
+"updated": "2026-12-08"
 },
 "NDAQ": {
 "industry": "Financial Data & Stock Exchanges",
 "name": "Nasdaq, Inc.",
 "sector": "Financial Services",
-"shares": 558977372,
-"updated": "2026-10-22"
+"shares": 554962751,
+"updated": "2026-12-08"
 },
 "NDSN": {
 "industry": "Specialty Industrial Machinery",
 "name": "Nordson Corporation",
 "sector": "Industrials",
-"shares": 55699366,
-"updated": "2026-10-22"
+"shares": 55717948,
+"updated": "2026-12-08"
 },
 "NEE": {
 "industry": "Utilities - Regulated Electric",
 "name": "NextEra Energy, Inc.",
 "sector": "Utilities",
-"shares": 2085978209,
-"updated": "2026-10-22"
+"shares": 2097306049,
+"updated": "2026-12-08"
 },
 "NEM": {
 "industry": "Gold",
 "name": "Newmont Corporation",
 "sector": "Basic Materials",
-"shares": 1053692271,
-"updated": "2026-10-22"
+"shares": 1039193185,
+"updated": "2026-12-08"
 },
 "NFLX": {
 "industry": "Entertainment",
 "name": "Netflix, Inc.",
 "sector": "Communication Services",
-"shares": 4163939676,
-"updated": "2026-10-22"
+"shares": 4106325903,
+"updated": "2026-12-08"
 },
 "NI": {
 "industry": "Utilities - Regulated Gas",
 "name": "NiSource Inc",
 "sector": "Utilities",
-"shares": 479560100,
-"updated": "2026-10-22"
+"shares": 479668642,
+"updated": "2026-12-08"
 },
 "NKE": {
 "industry": "Footwear & Accessories",
 "name": "Nike, Inc.",
 "sector": "Consumer Cyclical",
 "shares": 1203921077,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "NOC": {
 "industry": "Aerospace & Defense",
 "name": "Northrop Grumman Corporation",
 "sector": "Industrials",
-"shares": 142063026,
-"updated": "2026-10-22"
+"shares": 142064489,
+"updated": "2026-12-08"
 },
 "NOW": {
 "industry": "Software - Application",
 "name": "ServiceNow, Inc.",
 "sector": "Technology",
-"shares": 1033862000,
-"updated": "2026-10-22"
+"shares": 1037917000,
+"updated": "2026-12-08"
 },
 "NRG": {
 "industry": "Utilities - Independent Power Producers",
 "name": "NRG Energy, Inc.",
 "sector": "Utilities",
-"shares": 210210483,
-"updated": "2026-10-22"
+"shares": 210021280,
+"updated": "2026-12-08"
 },
 "NSC": {
 "industry": "Railroads",
 "name": "Norfolk Southern Corporation",
 "sector": "Industrials",
-"shares": 224608373,
-"updated": "2026-10-22"
+"shares": 224616686,
+"updated": "2026-12-08"
 },
 "NTAP": {
 "industry": "Software - Infrastructure",
 "name": "NetApp, Inc.",
 "sector": "Technology",
-"shares": 196419005,
-"updated": "2026-10-22"
+"shares": 195447354,
+"updated": "2026-12-08"
 },
 "NTRS": {
 "industry": "Asset Management",
 "name": "Northern Trust Corporation",
 "sector": "Financial Services",
-"shares": 182955653,
-"updated": "2026-10-22"
+"shares": 181117806,
+"updated": "2026-12-08"
 },
 "NUE": {
 "industry": "Steel",
 "name": "Nucor Corporation",
 "sector": "Basic Materials",
-"shares": 226875676,
-"updated": "2026-10-22"
+"shares": 224944177,
+"updated": "2026-12-08"
 },
 "NVDA": {
 "industry": "Semiconductors",
 "name": "NVIDIA Corporation",
 "sector": "Technology",
 "shares": 24147000000,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "NVR": {
 "industry": "Residential Construction",
 "name": "NVR, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 2678153,
-"updated": "2026-10-22"
+"shares": 2645788,
+"updated": "2026-12-08"
 },
 "NWS": {
 "industry": "Entertainment",
 "name": "News Corporation",
 "sector": "Communication Services",
-"shares": 179394896,
-"updated": "2026-10-22"
+"shares": 178567163,
+"updated": "2026-12-08"
 },
 "NWSA": {
 "industry": "Entertainment",
 "name": "News Corporation",
 "sector": "Communication Services",
-"shares": 359335193,
-"updated": "2026-10-22"
+"shares": 357476326,
+"updated": "2026-12-08"
 },
 "NXPI": {
 "industry": "Semiconductors",
 "name": "NXP Semiconductors N.V.",
 "sector": "Technology",
-"shares": 252164174,
-"updated": "2026-10-22"
+"shares": 252052988,
+"updated": "2026-12-08"
 },
 "O": {
 "industry": "REIT - Retail",
 "name": "Realty Income Corporation",
 "sector": "Real Estate",
-"shares": 946218033,
-"updated": "2026-10-22"
+"shares": 950997048,
+"updated": "2026-12-08"
 },
 "ODFL": {
 "industry": "Trucking",
 "name": "Old Dominion Freight Line, Inc.",
 "sector": "Industrials",
-"shares": 207968283,
-"updated": "2026-10-22"
+"shares": 206039886,
+"updated": "2026-12-08"
 },
 "OKE": {
 "industry": "Oil & Gas Midstream",
 "name": "ONEOK, Inc.",
 "sector": "Energy",
-"shares": 630409203,
-"updated": "2026-10-22"
+"shares": 630450437,
+"updated": "2026-12-08"
 },
 "OKTA": {
 "industry": "Software - Infrastructure",
@@ -2432,43 +2425,43 @@
 "industry": "Advertising Agencies",
 "name": "Omnicom Group Inc.",
 "sector": "Communication Services",
-"shares": 274345967,
-"updated": "2026-10-22"
+"shares": 272847468,
+"updated": "2026-12-08"
 },
 "ON": {
 "industry": "Semiconductors",
 "name": "ON Semiconductor Corporation",
 "sector": "Technology",
-"shares": 389318613,
-"updated": "2026-10-22"
+"shares": 389284489,
+"updated": "2026-12-08"
 },
 "ORCL": {
 "industry": "Software - Infrastructure",
 "name": "Oracle Corporation",
 "sector": "Technology",
-"shares": 3031501149,
-"updated": "2026-10-22"
+"shares": 3117708046,
+"updated": "2026-12-08"
 },
 "ORLY": {
 "industry": "Auto Parts",
 "name": "O'Reilly Automotive, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 808960792,
-"updated": "2026-10-22"
+"shares": 802048733,
+"updated": "2026-12-08"
 },
 "OTIS": {
 "industry": "Specialty Industrial Machinery",
 "name": "Otis Worldwide Corporation",
 "sector": "Industrials",
-"shares": 380669339,
-"updated": "2026-10-22"
+"shares": 380710513,
+"updated": "2026-12-08"
 },
 "OXY": {
 "industry": "Oil & Gas E&P",
 "name": "Occidental Petroleum Corporatio",
 "sector": "Energy",
-"shares": 999637371,
-"updated": "2026-10-22"
+"shares": 999894745,
+"updated": "2026-12-08"
 },
 "P": {
 "industry": "Computer Hardware",
@@ -2481,351 +2474,358 @@
 "industry": "Software - Infrastructure",
 "name": "Palo Alto Networks, Inc.",
 "sector": "Technology",
-"shares": 818000000,
-"updated": "2026-10-22"
+"shares": 821000000,
+"updated": "2026-12-08"
 },
 "PAYX": {
 "industry": "Software - Application",
 "name": "Paychex, Inc.",
 "sector": "Technology",
 "shares": 355980473,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "PCAR": {
 "industry": "Farm & Heavy Construction Machinery",
 "name": "PACCAR Inc.",
 "sector": "Industrials",
-"shares": 526364953,
-"updated": "2026-10-22"
+"shares": 526505329,
+"updated": "2026-12-08"
 },
 "PCG": {
 "industry": "Utilities - Regulated Electric",
 "name": "Pacific Gas & Electric Co.",
 "sector": "Utilities",
-"shares": 2202366906,
-"updated": "2026-10-22"
+"shares": 2202429703,
+"updated": "2026-12-08"
 },
 "PEG": {
 "industry": "Utilities - Regulated Electric",
 "name": "Public Service Enterprise Group",
 "sector": "Utilities",
-"shares": 498420030,
-"updated": "2026-10-22"
+"shares": 498515417,
+"updated": "2026-12-08"
 },
 "PEP": {
 "industry": "Beverages - Non-Alcoholic",
 "name": "Pepsico, Inc.",
 "sector": "Consumer Defensive",
 "shares": 1362741092,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "PFE": {
 "industry": "Drug Manufacturers - General",
 "name": "Pfizer, Inc.",
 "sector": "Healthcare",
-"shares": 5699673589,
-"updated": "2026-10-22"
+"shares": 5699853733,
+"updated": "2026-12-08"
 },
 "PFG": {
 "industry": "Asset Management",
 "name": "Principal Financial Group Inc",
 "sector": "Financial Services",
-"shares": 214104641,
-"updated": "2026-10-22"
+"shares": 212376467,
+"updated": "2026-12-08"
 },
 "PG": {
 "industry": "Household & Personal Products",
 "name": "Procter & Gamble Company (The)",
 "sector": "Consumer Defensive",
-"shares": 2322672312,
-"updated": "2026-10-22"
+"shares": 2317783143,
+"updated": "2026-12-08"
 },
 "PGR": {
 "industry": "Insurance - Property & Casualty",
 "name": "Progressive Corporation (The)",
 "sector": "Financial Services",
-"shares": 580400000,
-"updated": "2026-10-22"
+"shares": 577700000,
+"updated": "2026-12-08"
 },
 "PH": {
 "industry": "Specialty Industrial Machinery",
 "name": "Parker-Hannifin Corporation",
 "sector": "Industrials",
-"shares": 126112415,
-"updated": "2026-10-22"
+"shares": 126096795,
+"updated": "2026-12-08"
 },
 "PHM": {
 "industry": "Residential Construction",
 "name": "PulteGroup, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 190486353,
-"updated": "2026-10-22"
+"shares": 184086754,
+"updated": "2026-12-08"
 },
 "PKG": {
 "industry": "Packaging & Containers",
 "name": "Packaging Corporation of Americ",
 "sector": "Consumer Cyclical",
-"shares": 89098299,
-"updated": "2026-10-22"
+"shares": 89094661,
+"updated": "2026-12-08"
 },
 "PLD": {
 "industry": "REIT - Industrial",
 "name": "Prologis, Inc.",
 "sector": "Real Estate",
-"shares": 950333372,
-"updated": "2026-10-22"
+"shares": 950513000,
+"updated": "2026-12-08"
 },
 "PLTR": {
 "industry": "Software - Infrastructure",
 "name": "Palantir Technologies Inc.",
 "sector": "Technology",
-"shares": 2300713329,
-"updated": "2026-10-22"
+"shares": 2306705341,
+"updated": "2026-12-08"
 },
 "PM": {
 "industry": "Tobacco",
 "name": "Philip Morris International Inc",
 "sector": "Consumer Defensive",
-"shares": 1558613439,
-"updated": "2026-10-22"
+"shares": 1558655629,
+"updated": "2026-12-08"
 },
 "PNC": {
 "industry": "Banks - Regional",
 "name": "PNC Financial Services Group, I",
 "sector": "Financial Services",
-"shares": 398943667,
-"updated": "2026-10-22"
+"shares": 396778009,
+"updated": "2026-12-08"
 },
 "PNR": {
 "industry": "Specialty Industrial Machinery",
 "name": "Pentair plc.",
 "sector": "Industrials",
-"shares": 159600000,
-"updated": "2026-10-22"
+"shares": 159654682,
+"updated": "2026-12-08"
 },
 "PNW": {
 "industry": "Utilities - Regulated Electric",
 "name": "Pinnacle West Capital Corporati",
 "sector": "Utilities",
-"shares": 121197234,
-"updated": "2026-10-22"
+"shares": 121201207,
+"updated": "2026-12-08"
 },
 "PODD": {
 "industry": "Medical Devices",
 "name": "Insulet Corporation",
 "sector": "Healthcare",
-"shares": 69354199,
-"updated": "2026-10-22"
+"shares": 69371043,
+"updated": "2026-12-08"
 },
 "PPG": {
 "industry": "Specialty Chemicals",
 "name": "PPG Industries, Inc.",
 "sector": "Basic Materials",
-"shares": 222300000,
-"updated": "2026-10-22"
+"shares": 220900000,
+"updated": "2026-12-08"
 },
 "PPL": {
 "industry": "Utilities - Regulated Electric",
 "name": "PPL Corporation",
 "sector": "Utilities",
-"shares": 752544841,
-"updated": "2026-10-22"
+"shares": 752747825,
+"updated": "2026-12-08"
 },
 "PRU": {
 "industry": "Insurance - Life",
 "name": "Prudential Financial, Inc.",
 "sector": "Financial Services",
-"shares": 345000000,
-"updated": "2026-10-22"
+"shares": 343000000,
+"updated": "2026-12-08"
 },
 "PSA": {
 "industry": "REIT - Industrial",
 "name": "Public Storage",
 "sector": "Real Estate",
-"shares": 186852295,
-"updated": "2026-10-22"
+"shares": 186843449,
+"updated": "2026-12-08"
 },
 "PSX": {
 "industry": "Oil & Gas Refining & Marketing",
 "name": "Phillips 66",
 "sector": "Energy",
-"shares": 400935020,
-"updated": "2026-10-22"
+"shares": 390072362,
+"updated": "2026-12-08"
 },
 "PTC": {
 "industry": "Software - Application",
 "name": "PTC Inc.",
 "sector": "Technology",
-"shares": 108632228,
-"updated": "2026-10-22"
+"shares": 109025686,
+"updated": "2026-12-08"
 },
 "PWR": {
 "industry": "Engineering & Construction",
 "name": "Quanta Services, Inc.",
 "sector": "Industrials",
-"shares": 150343393,
-"updated": "2026-10-22"
+"shares": 150677145,
+"updated": "2026-12-08"
 },
 "PYPL": {
 "industry": "Credit Services",
 "name": "PayPal Holdings, Inc.",
 "sector": "Financial Services",
-"shares": 855460874,
-"updated": "2026-10-22"
+"shares": 830658298,
+"updated": "2026-12-08"
 },
 "Q": {
 "industry": "Semiconductor Equipment & Materials",
 "name": "Qnity Electronics, Inc.",
 "sector": "Technology",
-"shares": 209208543,
-"updated": "2026-10-22"
+"shares": 209043355,
+"updated": "2026-12-08"
 },
 "QCOM": {
 "industry": "Semiconductors",
 "name": "QUALCOMM Incorporated",
 "sector": "Technology",
-"shares": 1067839507,
-"updated": "2026-10-22"
+"shares": 1070000000,
+"updated": "2026-12-08"
 },
 "RCL": {
 "industry": "Travel Services",
 "name": "Royal Caribbean Cruises Ltd.",
 "sector": "Consumer Cyclical",
-"shares": 267452084,
-"updated": "2026-10-22"
+"shares": 267470925,
+"updated": "2026-12-08"
 },
 "RDDT": {
 "industry": "Internet Content & Information",
 "name": "Reddit, Inc.",
 "sector": "Communication Services",
-"shares": 146103200,
-"updated": "2026-10-22"
+"shares": 146942127,
+"updated": "2026-12-08"
 },
 "REG": {
 "industry": "REIT - Retail",
 "name": "Regency Centers Corporation",
 "sector": "Real Estate",
-"shares": 183120547,
-"updated": "2026-10-22"
+"shares": 183125078,
+"updated": "2026-12-08"
 },
 "REGN": {
 "industry": "Biotechnology",
 "name": "Regeneron Pharmaceuticals, Inc.",
 "sector": "Healthcare",
-"shares": 101137842,
-"updated": "2026-10-22"
+"shares": 101630713,
+"updated": "2026-12-08"
 },
 "RF": {
 "industry": "Banks - Regional",
 "name": "Regions Financial Corporation",
 "sector": "Financial Services",
-"shares": 851929506,
-"updated": "2026-10-22"
+"shares": 848847340,
+"updated": "2026-12-08"
 },
 "RJF": {
 "industry": "Asset Management",
 "name": "Raymond James Financial, Inc.",
 "sector": "Financial Services",
-"shares": 192100000,
-"updated": "2026-10-22"
+"shares": 191128182,
+"updated": "2026-12-08"
+},
+"RKT": {
+"industry": "Mortgage Finance",
+"name": "Rocket Companies, Inc.",
+"sector": "Financial Services",
+"shares": 1913456820,
+"updated": "2026-12-08"
 },
 "RL": {
 "industry": "Apparel Manufacturing",
 "name": "Ralph Lauren Corporation",
 "sector": "Consumer Cyclical",
-"shares": 37700963,
-"updated": "2026-10-22"
+"shares": 37220433,
+"updated": "2026-12-08"
 },
 "RMD": {
 "industry": "Medical Instruments & Supplies",
 "name": "ResMed Inc.",
 "sector": "Healthcare",
-"shares": 140639243,
-"updated": "2026-10-22"
+"shares": 140657071,
+"updated": "2026-12-08"
 },
 "ROK": {
 "industry": "Specialty Industrial Machinery",
 "name": "Rockwell Automation, Inc.",
 "sector": "Industrials",
-"shares": 111273953,
-"updated": "2026-10-22"
+"shares": 109758673,
+"updated": "2026-12-08"
 },
 "ROL": {
 "industry": "Personal Services",
 "name": "Rollins, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 481145404,
-"updated": "2026-10-22"
+"shares": 478045280,
+"updated": "2026-12-08"
 },
 "ROP": {
 "industry": "Software - Application",
 "name": "Roper Technologies, Inc.",
 "sector": "Technology",
-"shares": 98900874,
-"updated": "2026-10-22"
+"shares": 99036429,
+"updated": "2026-12-08"
 },
 "ROST": {
 "industry": "Apparel Retail",
 "name": "Ross Stores, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 320781076,
-"updated": "2026-10-22"
+"shares": 319453110,
+"updated": "2026-12-08"
 },
 "RSG": {
 "industry": "Waste Management",
 "name": "Republic Services, Inc.",
 "sector": "Industrials",
-"shares": 306212978,
-"updated": "2026-10-22"
+"shares": 304639653,
+"updated": "2026-12-08"
 },
 "RTX": {
 "industry": "Aerospace & Defense",
 "name": "RTX Corporation",
 "sector": "Industrials",
-"shares": 1347758144,
-"updated": "2026-10-22"
+"shares": 1349440548,
+"updated": "2026-12-08"
 },
 "RVTY": {
 "industry": "Diagnostics & Research",
 "name": "Revvity, Inc.",
 "sector": "Healthcare",
-"shares": 111586401,
-"updated": "2026-10-22"
+"shares": 111638757,
+"updated": "2026-12-08"
 },
 "SBAC": {
 "industry": "REIT - Specialty",
 "name": "SBA Communications Corporation",
 "sector": "Real Estate",
-"shares": 106088110,
-"updated": "2026-10-22"
+"shares": 104427989,
+"updated": "2026-12-08"
 },
 "SBUX": {
 "industry": "Restaurants",
 "name": "Starbucks Corporation",
 "sector": "Consumer Cyclical",
-"shares": 1140000000,
-"updated": "2026-10-22"
+"shares": 1140100000,
+"updated": "2026-12-08"
 },
 "SCHW": {
 "industry": "Capital Markets",
 "name": "Charles Schwab Corporation (The",
 "sector": "Financial Services",
-"shares": 1729335714,
-"updated": "2026-10-22"
+"shares": 1726007705,
+"updated": "2026-12-08"
 },
 "SHW": {
 "industry": "Specialty Chemicals",
 "name": "Sherwin-Williams Company (The)",
 "sector": "Basic Materials",
-"shares": 242758151,
-"updated": "2026-10-22"
+"shares": 241588072,
+"updated": "2026-12-08"
 },
 "SJM": {
 "industry": "Packaged Foods",
 "name": "The J.M. Smucker Company",
 "sector": "Consumer Defensive",
-"shares": 106823183,
-"updated": "2026-10-22"
+"shares": 106951351,
+"updated": "2026-12-08"
 },
 "SKYD": {
 "industry": "Entertainment",
@@ -2838,309 +2838,309 @@
 "industry": "Oil & Gas Equipment & Services",
 "name": "SLB Limited",
 "sector": "Energy",
-"shares": 1484143231,
-"updated": "2026-10-22"
+"shares": 1476029613,
+"updated": "2026-12-08"
 },
 "SMCI": {
 "industry": "Computer Hardware",
 "name": "Super Micro Computer, Inc.",
 "sector": "Technology",
-"shares": 656965384,
-"updated": "2026-10-22"
+"shares": 659227367,
+"updated": "2026-12-08"
+},
+"SN": {
+"industry": "Furnishings, Fixtures & Appliances",
+"name": "SharkNinja, Inc.",
+"sector": "Consumer Cyclical",
+"shares": 140911501,
+"updated": "2026-12-08"
 },
 "SNA": {
 "industry": "Tools & Accessories",
 "name": "Snap-On Incorporated",
 "sector": "Industrials",
-"shares": 51727124,
-"updated": "2026-10-22"
+"shares": 51581233,
+"updated": "2026-12-08"
 },
 "SNDK": {
 "industry": "Computer Hardware",
 "name": "Sandisk Corporation",
 "sector": "Technology",
-"shares": 144527564,
-"updated": "2026-10-22"
+"shares": 1138314920,
+"updated": "2026-12-08"
 },
 "SNPS": {
 "industry": "Software - Infrastructure",
 "name": "Synopsys, Inc.",
 "sector": "Technology",
 "shares": 191636646,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "SO": {
 "industry": "Utilities - Regulated Electric",
 "name": "Southern Company (The)",
 "sector": "Utilities",
-"shares": 1150362966,
-"updated": "2026-10-22"
+"shares": 1164261029,
+"updated": "2026-12-08"
 },
 "SOLV": {
 "industry": "Medical Instruments & Supplies",
 "name": "Solventum Corporation",
 "sector": "Healthcare",
-"shares": 170223729,
-"updated": "2026-10-22"
+"shares": 169956897,
+"updated": "2026-12-08"
 },
 "SPG": {
 "industry": "REIT - Retail",
 "name": "Simon Property Group, Inc.",
 "sector": "Real Estate",
-"shares": 323551515,
-"updated": "2026-10-22"
+"shares": 322462211,
+"updated": "2026-12-08"
 },
 "SPGI": {
 "industry": "Financial Data & Stock Exchanges",
 "name": "S&P Global Inc.",
 "sector": "Financial Services",
-"shares": 294800000,
-"updated": "2026-10-22"
+"shares": 289900000,
+"updated": "2026-12-08"
 },
 "SRE": {
 "industry": "Utilities - Diversified",
 "name": "DBA Sempra",
 "sector": "Utilities",
-"shares": 653900348,
-"updated": "2026-10-22"
+"shares": 654119591,
+"updated": "2026-12-08"
 },
 "STE": {
 "industry": "Medical Devices",
 "name": "STERIS plc (Ireland)",
 "sector": "Healthcare",
-"shares": 97500110,
-"updated": "2026-10-22"
+"shares": 97107020,
+"updated": "2026-12-08"
 },
 "STLD": {
 "industry": "Steel",
 "name": "Steel Dynamics, Inc.",
 "sector": "Basic Materials",
-"shares": 143328088,
-"updated": "2026-10-22"
+"shares": 142217487,
+"updated": "2026-12-08"
 },
 "STT": {
 "industry": "Asset Management",
 "name": "State Street Corporation",
 "sector": "Financial Services",
-"shares": 274701765,
-"updated": "2026-10-22"
+"shares": 272078043,
+"updated": "2026-12-08"
 },
 "STX": {
 "industry": "Computer Hardware",
 "name": "Seagate Technology Holdings PLC",
 "sector": "Technology",
-"shares": 227393014,
-"updated": "2026-10-22"
+"shares": 229561109,
+"updated": "2026-12-08"
 },
 "STZ": {
 "industry": "Beverages - Brewers",
 "name": "Constellation Brands, Inc.",
 "sector": "Consumer Defensive",
 "shares": 169198487,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "SW": {
 "industry": "Packaging & Containers",
 "name": "Smurfit WestRock plc",
 "sector": "Consumer Cyclical",
-"shares": 524522908,
-"updated": "2026-10-22"
+"shares": 524526976,
+"updated": "2026-12-08"
 },
 "SWK": {
 "industry": "Tools & Accessories",
 "name": "Stanley Black & Decker, Inc.",
 "sector": "Industrials",
-"shares": 151016641,
-"updated": "2026-10-22"
+"shares": 148696226,
+"updated": "2026-12-08"
 },
 "SWKS": {
 "industry": "Semiconductors",
 "name": "Skyworks Solutions, Inc.",
 "sector": "Technology",
-"shares": 235165549,
-"updated": "2026-10-22"
+"shares": 234854620,
+"updated": "2026-12-08"
 },
 "SYF": {
 "industry": "Credit Services",
 "name": "Synchrony Financial",
 "sector": "Financial Services",
-"shares": 325370840,
-"updated": "2026-10-22"
+"shares": 311404854,
+"updated": "2026-12-08"
 },
 "SYK": {
 "industry": "Medical Devices",
 "name": "Stryker Corporation",
 "sector": "Healthcare",
-"shares": 383573046,
-"updated": "2026-10-22"
+"shares": 380691004,
+"updated": "2026-12-08"
 },
 "SYY": {
 "industry": "Food Distribution",
 "name": "Sysco Corporation",
 "sector": "Consumer Defensive",
-"shares": 491913960,
-"updated": "2026-10-22"
+"shares": 492270756,
+"updated": "2026-12-08"
 },
 "T": {
 "industry": "Telecom Services",
 "name": "AT&T Inc.",
 "sector": "Communication Services",
-"shares": 6852385650,
-"updated": "2026-10-22"
+"shares": 6736473433,
+"updated": "2026-12-08"
 },
 "TDG": {
 "industry": "Aerospace & Defense",
 "name": "Transdigm Group Incorporated",
 "sector": "Industrials",
-"shares": 55276525,
-"updated": "2026-10-22"
+"shares": 54589836,
+"updated": "2026-12-08"
 },
 "TDY": {
 "industry": "Scientific & Technical Instruments",
 "name": "Teledyne Technologies Incorpora",
 "sector": "Technology",
-"shares": 46355673,
-"updated": "2026-10-22"
-},
-"TECH": {
-"industry": "Biotechnology",
-"name": "Bio-Techne Corp",
-"sector": "Healthcare",
-"shares": 156818238,
-"updated": "2026-10-22"
+"shares": 46036417,
+"updated": "2026-12-08"
 },
 "TEL": {
 "industry": "Electronic Components",
 "name": "TE Connectivity plc",
 "sector": "Technology",
-"shares": 289513228,
-"updated": "2026-10-22"
+"shares": 286695097,
+"updated": "2026-12-08"
 },
 "TER": {
 "industry": "Semiconductor Equipment & Materials",
 "name": "Teradyne, Inc.",
 "sector": "Technology",
-"shares": 156340750,
-"updated": "2026-10-22"
+"shares": 156124751,
+"updated": "2026-12-08"
 },
 "TFC": {
 "industry": "Banks - Regional",
 "name": "Truist Financial Corporation",
 "sector": "Financial Services",
-"shares": 1221626188,
-"updated": "2026-10-22"
+"shares": 1198488412,
+"updated": "2026-12-08"
 },
 "TGT": {
 "industry": "Discount Stores",
 "name": "Target Corporation",
 "sector": "Consumer Defensive",
-"shares": 454296736,
-"updated": "2026-10-22"
+"shares": 452742139,
+"updated": "2026-12-08"
 },
 "TJX": {
 "industry": "Apparel Retail",
 "name": "TJX Companies, Inc. (The)",
 "sector": "Consumer Cyclical",
-"shares": 1099974061,
-"updated": "2026-10-22"
+"shares": 1094143141,
+"updated": "2026-12-08"
 },
 "TKO": {
 "industry": "Entertainment",
 "name": "TKO Group Holdings, Inc.",
 "sector": "Communication Services",
-"shares": 73111098,
-"updated": "2026-10-22"
+"shares": 72440231,
+"updated": "2026-12-08"
 },
 "TMO": {
 "industry": "Diagnostics & Research",
 "name": "Thermo Fisher Scientific Inc",
 "sector": "Healthcare",
-"shares": 369747286,
-"updated": "2026-10-22"
+"shares": 370515868,
+"updated": "2026-12-08"
 },
 "TMUS": {
 "industry": "Telecom Services",
 "name": "T-Mobile US, Inc.",
 "sector": "Communication Services",
-"shares": 1072671613,
-"updated": "2026-10-22"
+"shares": 1059272571,
+"updated": "2026-12-08"
 },
 "TPL": {
 "industry": "Oil & Gas E&P",
 "name": "Texas Pacific Land Corporation",
 "sector": "Energy",
 "shares": 68974683,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "TPR": {
 "industry": "Luxury Goods",
 "name": "Tapestry, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 198435342,
-"updated": "2026-10-22"
+"shares": 196516496,
+"updated": "2026-12-08"
 },
 "TRGP": {
 "industry": "Oil & Gas Midstream",
 "name": "Targa Resources, Inc.",
 "sector": "Energy",
-"shares": 214431021,
-"updated": "2026-10-22"
+"shares": 214464414,
+"updated": "2026-12-08"
 },
 "TRMB": {
 "industry": "Scientific & Technical Instruments",
 "name": "Trimble Inc.",
 "sector": "Technology",
-"shares": 233179848,
-"updated": "2026-10-22"
+"shares": 229243001,
+"updated": "2026-12-08"
 },
 "TROW": {
 "industry": "Asset Management",
 "name": "T. Rowe Price Group, Inc.",
 "sector": "Financial Services",
-"shares": 213315850,
-"updated": "2026-10-22"
+"shares": 213325929,
+"updated": "2026-12-08"
 },
 "TRV": {
 "industry": "Insurance - Property & Casualty",
 "name": "The Travelers Companies, Inc.",
 "sector": "Financial Services",
-"shares": 208575022,
-"updated": "2026-10-22"
+"shares": 204946347,
+"updated": "2026-12-08"
 },
 "TSCO": {
 "industry": "Specialty Retail",
 "name": "Tractor Supply Company",
 "sector": "Consumer Cyclical",
-"shares": 521040137,
-"updated": "2026-10-22"
+"shares": 518573690,
+"updated": "2026-12-08"
 },
 "TSLA": {
 "industry": "Auto Manufacturers",
 "name": "Tesla, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 3949547394,
-"updated": "2026-10-22"
+"shares": 3952757946,
+"updated": "2026-12-08"
 },
 "TSN": {
 "industry": "Farm Products",
 "name": "Tyson Foods, Inc.",
 "sector": "Consumer Defensive",
-"shares": 281792507,
-"updated": "2026-10-22"
+"shares": 274521161,
+"updated": "2026-12-08"
 },
 "TT": {
 "industry": "Building Products & Equipment",
 "name": "Trane Technologies plc",
 "sector": "Industrials",
-"shares": 220023177,
-"updated": "2026-10-22"
+"shares": 218895337,
+"updated": "2026-12-08"
 },
 "TTWO": {
 "industry": "Electronic Gaming & Multimedia",
 "name": "Take-Two Interactive Software, ",
 "sector": "Communication Services",
-"shares": 186980443,
-"updated": "2026-10-22"
+"shares": 187213488,
+"updated": "2026-12-08"
 },
 "TWLO": {
 "industry": "Software - Infrastructure",
@@ -3153,190 +3153,190 @@
 "industry": "Semiconductors",
 "name": "Texas Instruments Incorporated",
 "sector": "Technology",
-"shares": 913247686,
-"updated": "2026-10-22"
+"shares": 913770316,
+"updated": "2026-12-08"
 },
 "TXT": {
 "industry": "Aerospace & Defense",
 "name": "Textron Inc.",
 "sector": "Industrials",
-"shares": 171986917,
-"updated": "2026-10-22"
+"shares": 169399979,
+"updated": "2026-12-08"
 },
 "TYL": {
 "industry": "Software - Application",
 "name": "Tyler Technologies, Inc.",
 "sector": "Technology",
-"shares": 40952274,
-"updated": "2026-10-22"
+"shares": 39759524,
+"updated": "2026-12-08"
 },
 "UAL": {
 "industry": "Airlines",
 "name": "United Airlines Holdings, Inc.",
 "sector": "Industrials",
-"shares": 324583772,
-"updated": "2026-10-22"
+"shares": 324894375,
+"updated": "2026-12-08"
 },
 "UBER": {
 "industry": "Software - Application",
 "name": "Uber Technologies, Inc.",
 "sector": "Technology",
-"shares": 2042560121,
-"updated": "2026-10-22"
+"shares": 2041898070,
+"updated": "2026-12-08"
 },
 "UDR": {
 "industry": "REIT - Residential",
 "name": "UDR, Inc.",
 "sector": "Real Estate",
-"shares": 321264222,
-"updated": "2026-10-22"
+"shares": 316888770,
+"updated": "2026-12-08"
 },
 "UHS": {
 "industry": "Medical Care Facilities",
 "name": "Universal Health Services, Inc.",
 "sector": "Healthcare",
-"shares": 51687770,
-"updated": "2026-10-22"
+"shares": 50403612,
+"updated": "2026-12-08"
 },
 "ULTA": {
 "industry": "Specialty Retail",
 "name": "Ulta Beauty, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 42757471,
-"updated": "2026-10-22"
+"shares": 41986162,
+"updated": "2026-12-08"
 },
 "UNH": {
 "industry": "Healthcare Plans",
 "name": "UnitedHealth Group Incorporated",
 "sector": "Healthcare",
-"shares": 897594847,
-"updated": "2026-10-22"
+"shares": 896022611,
+"updated": "2026-12-08"
 },
 "UNP": {
 "industry": "Railroads",
 "name": "Union Pacific Corporation",
 "sector": "Industrials",
-"shares": 594075498,
-"updated": "2026-10-22"
+"shares": 594250416,
+"updated": "2026-12-08"
 },
 "UPS": {
 "industry": "Integrated Freight & Logistics",
 "name": "United Parcel Service, Inc.",
 "sector": "Industrials",
-"shares": 749349405,
-"updated": "2026-10-22"
+"shares": 751657335,
+"updated": "2026-12-08"
 },
 "URI": {
 "industry": "Rental & Leasing Services",
 "name": "United Rentals, Inc.",
 "sector": "Industrials",
-"shares": 62242489,
-"updated": "2026-10-22"
+"shares": 61916588,
+"updated": "2026-12-08"
 },
 "USB": {
 "industry": "Banks - Regional",
 "name": "U.S. Bancorp",
 "sector": "Financial Services",
-"shares": 1558051446,
-"updated": "2026-10-22"
+"shares": 1558208825,
+"updated": "2026-12-08"
 },
 "V": {
 "industry": "Credit Services",
 "name": "Visa Inc.",
 "sector": "Financial Services",
-"shares": 1704112694,
-"updated": "2026-10-22"
+"shares": 1724473215,
+"updated": "2026-12-08"
 },
 "VEEV": {
 "industry": "Health Information Services",
 "name": "Veeva Systems Inc.",
 "sector": "Healthcare",
 "shares": 161908850,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "VICI": {
 "industry": "REIT - Diversified",
 "name": "VICI Properties Inc.",
 "sector": "Real Estate",
-"shares": 1101077562,
-"updated": "2026-10-22"
+"shares": 1101085584,
+"updated": "2026-12-08"
 },
 "VLO": {
 "industry": "Oil & Gas Refining & Marketing",
 "name": "Valero Energy Corporation",
 "sector": "Energy",
-"shares": 287927461,
-"updated": "2026-10-22"
+"shares": 278884400,
+"updated": "2026-12-08"
 },
 "VLTO": {
 "industry": "Pollution & Treatment Controls",
 "name": "Veralto Corp",
 "sector": "Industrials",
-"shares": 243793344,
-"updated": "2026-10-22"
+"shares": 243141824,
+"updated": "2026-12-08"
 },
 "VMC": {
 "industry": "Building Materials",
 "name": "Vulcan Materials Company (Holdi",
 "sector": "Basic Materials",
-"shares": 129578739,
-"updated": "2026-10-22"
+"shares": 128344422,
+"updated": "2026-12-08"
 },
 "VMRK": {
 "industry": "REIT - Residential",
 "name": "Vivmark Residential",
 "sector": "Real Estate",
-"shares": 773779120,
-"updated": "2026-10-22"
+"shares": 774798545,
+"updated": "2026-12-08"
 },
 "VRSK": {
 "industry": "Consulting Services",
 "name": "Verisk Analytics, Inc.",
 "sector": "Industrials",
-"shares": 130156012,
-"updated": "2026-10-22"
+"shares": 128286417,
+"updated": "2026-12-08"
 },
 "VRSN": {
 "industry": "Software - Infrastructure",
 "name": "VeriSign, Inc.",
 "sector": "Technology",
-"shares": 90400000,
-"updated": "2026-10-22"
+"shares": 89700000,
+"updated": "2026-12-08"
 },
 "VRT": {
 "industry": "Electrical Equipment & Parts",
 "name": "Vertiv Holdings, LLC",
 "sector": "Industrials",
-"shares": 384988173,
-"updated": "2026-10-22"
+"shares": 385060421,
+"updated": "2026-12-08"
 },
 "VRTX": {
 "industry": "Biotechnology",
 "name": "Vertex Pharmaceuticals Incorpor",
 "sector": "Healthcare",
-"shares": 253460924,
-"updated": "2026-10-22"
+"shares": 253537674,
+"updated": "2026-12-08"
 },
 "VST": {
 "industry": "Utilities - Independent Power Producers",
 "name": "Vistra Corp.",
 "sector": "Utilities",
-"shares": 335635195,
-"updated": "2026-10-22"
+"shares": 339394683,
+"updated": "2026-12-08"
 },
 "VTR": {
 "industry": "REIT - Healthcare Facilities",
 "name": "Ventas, Inc.",
 "sector": "Real Estate",
-"shares": 512946359,
-"updated": "2026-10-22"
+"shares": 528820000,
+"updated": "2026-12-08"
 },
 "VTRS": {
 "industry": "Drug Manufacturers - Specialty & Generic",
 "name": "Viatris Inc.",
 "sector": "Healthcare",
-"shares": 1148590864,
-"updated": "2026-10-22"
+"shares": 1146454729,
+"updated": "2026-12-08"
 },
 "VYLR": {
 "industry": "Shell Companies",
@@ -3349,175 +3349,175 @@
 "industry": "Telecom Services",
 "name": "Verizon Communications Inc.",
 "sector": "Communication Services",
-"shares": 4154775202,
-"updated": "2026-10-22"
+"shares": 4144598336,
+"updated": "2026-12-08"
 },
 "WAB": {
 "industry": "Railroads",
 "name": "Westinghouse Air Brake Technolo",
 "sector": "Industrials",
-"shares": 168910851,
-"updated": "2026-10-22"
+"shares": 167802384,
+"updated": "2026-12-08"
 },
 "WAT": {
 "industry": "Diagnostics & Research",
 "name": "Waters Corporation",
 "sector": "Healthcare",
-"shares": 98185855,
-"updated": "2026-10-22"
+"shares": 98285634,
+"updated": "2026-12-08"
 },
 "WDAY": {
 "industry": "Software - Application",
 "name": "Workday, Inc.",
 "sector": "Technology",
-"shares": 196000000,
-"updated": "2026-10-22"
+"shares": 194000000,
+"updated": "2026-12-08"
 },
 "WDC": {
 "industry": "Computer Hardware",
 "name": "Western Digital Corporation",
 "sector": "Technology",
 "shares": 374323269,
-"updated": "2026-10-22"
+"updated": "2026-12-08"
 },
 "WEC": {
 "industry": "Utilities - Regulated Electric",
 "name": "WEC Energy Group, Inc.",
 "sector": "Utilities",
-"shares": 325849383,
-"updated": "2026-10-22"
+"shares": 328992329,
+"updated": "2026-12-08"
 },
 "WELL": {
 "industry": "REIT - Healthcare Facilities",
 "name": "Welltower Inc.",
 "sector": "Real Estate",
-"shares": 720572011,
-"updated": "2026-10-22"
+"shares": 733609863,
+"updated": "2026-12-08"
 },
 "WFC": {
 "industry": "Banks - Diversified",
 "name": "Wells Fargo & Company",
 "sector": "Financial Services",
-"shares": 3001638935,
-"updated": "2026-10-22"
+"shares": 3001850317,
+"updated": "2026-12-08"
 },
 "WM": {
 "industry": "Waste Management",
 "name": "Waste Management, Inc.",
 "sector": "Industrials",
-"shares": 399715184,
-"updated": "2026-10-22"
+"shares": 397634916,
+"updated": "2026-12-08"
 },
 "WMB": {
 "industry": "Oil & Gas Midstream",
 "name": "Williams Companies, Inc. (The)",
 "sector": "Energy",
-"shares": 1223167472,
-"updated": "2026-10-22"
+"shares": 1250202516,
+"updated": "2026-12-08"
 },
 "WMT": {
 "industry": "Discount Stores",
 "name": "Walmart Inc.",
 "sector": "Consumer Defensive",
-"shares": 7958079155,
-"updated": "2026-10-22"
+"shares": 7918469898,
+"updated": "2026-12-08"
 },
 "WRB": {
 "industry": "Insurance - Property & Casualty",
 "name": "W.R. Berkley Corporation",
 "sector": "Financial Services",
-"shares": 371227529,
-"updated": "2026-10-22"
+"shares": 371515776,
+"updated": "2026-12-08"
 },
 "WSM": {
 "industry": "Specialty Retail",
 "name": "Williams-Sonoma, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 117779173,
-"updated": "2026-10-22"
+"shares": 117067205,
+"updated": "2026-12-08"
 },
 "WST": {
 "industry": "Medical Instruments & Supplies",
 "name": "West Pharmaceutical Services, I",
 "sector": "Healthcare",
-"shares": 70375762,
-"updated": "2026-10-22"
+"shares": 69661036,
+"updated": "2026-12-08"
 },
 "WTW": {
 "industry": "Insurance Brokers",
 "name": "Willis Towers Watson Public Lim",
 "sector": "Financial Services",
-"shares": 92871937,
-"updated": "2026-10-22"
+"shares": 92216232,
+"updated": "2026-12-08"
 },
 "WY": {
 "industry": "REIT - Specialty",
 "name": "Weyerhaeuser Company",
 "sector": "Real Estate",
-"shares": 720736000,
-"updated": "2026-10-22"
+"shares": 720344000,
+"updated": "2026-12-08"
 },
 "WYNN": {
 "industry": "Resorts & Casinos",
 "name": "Wynn Resorts, Limited",
 "sector": "Consumer Cyclical",
-"shares": 102973891,
-"updated": "2026-10-22"
+"shares": 102551611,
+"updated": "2026-12-08"
 },
 "XEL": {
 "industry": "Utilities - Regulated Electric",
 "name": "Xcel Energy Inc.",
 "sector": "Utilities",
-"shares": 624634306,
-"updated": "2026-10-22"
+"shares": 641874448,
+"updated": "2026-12-08"
 },
 "XOM": {
 "industry": "Oil & Gas Integrated",
 "name": "ExxonMobil Holdings Corporation",
 "sector": "Energy",
-"shares": 4111911960,
-"updated": "2026-10-22"
+"shares": 4079222444,
+"updated": "2026-12-08"
 },
 "XYL": {
 "industry": "Specialty Industrial Machinery",
 "name": "Xylem Inc.",
 "sector": "Industrials",
-"shares": 233486812,
-"updated": "2026-10-22"
+"shares": 229334592,
+"updated": "2026-12-08"
 },
 "XYZ": {
 "industry": "Software - Infrastructure",
 "name": "Block, Inc.",
 "sector": "Technology",
-"shares": 540816000,
-"updated": "2026-10-22"
+"shares": 544546000,
+"updated": "2026-12-08"
 },
 "YUM": {
 "industry": "Restaurants",
 "name": "Yum! Brands, Inc.",
 "sector": "Consumer Cyclical",
-"shares": 272901085,
-"updated": "2026-10-22"
+"shares": 268258657,
+"updated": "2026-12-08"
 },
 "ZBH": {
 "industry": "Medical Devices",
 "name": "Zimmer Biomet Holdings, Inc.",
 "sector": "Healthcare",
-"shares": 190737689,
-"updated": "2026-10-22"
+"shares": 189253888,
+"updated": "2026-12-08"
 },
 "ZBRA": {
 "industry": "Communication Equipment",
 "name": "Zebra Technologies Corporation",
 "sector": "Technology",
-"shares": 47310660,
-"updated": "2026-10-22"
+"shares": 47087454,
+"updated": "2026-12-08"
 },
 "ZTS": {
 "industry": "Drug Manufacturers - Specialty & Generic",
 "name": "Zoetis Inc.",
 "sector": "Healthcare",
-"shares": 413223602,
-"updated": "2026-10-22"
+"shares": 406316147,
+"updated": "2026-12-08"
 }
 }
