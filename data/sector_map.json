@@ -279,13 +279,6 @@
 "shares": 202430074,
 "updated": "2026-12-08"
 },
-"ARE": {
-"industry": "REIT - Healthcare Facilities",
-"name": "Alexandria Real Estate Equities",
-"sector": "Real Estate",
-"shares": 174160645,
-"updated": "2026-12-08"
-},
 "ARES": {
 "industry": "Asset Management",
 "name": "Ares Management Corporation",
@@ -1973,6 +1966,13 @@
 "shares": 231004640,
 "updated": "2026-12-08"
 },
+"LNG": {
+"industry": "Oil & Gas Midstream",
+"name": "Cheniere Energy, Inc.",
+"sector": "Energy",
+"shares": 204203914,
+"updated": "2026-12-24"
+},
 "LNT": {
 "industry": "Utilities - Regulated Electric",
 "name": "Alliant Energy Corporation",
@@ -2153,13 +2153,6 @@
 "name": "Altria Group, Inc.",
 "sector": "Consumer Defensive",
 "shares": 1663436915,
-"updated": "2026-12-08"
-},
-"MOS": {
-"industry": "Agricultural Inputs",
-"name": "Mosaic Company (The)",
-"sector": "Basic Materials",
-"shares": 317903655,
 "updated": "2026-12-08"
 },
 "MPC": {
@@ -2742,6 +2735,13 @@
 "sector": "Healthcare",
 "shares": 140657071,
 "updated": "2026-12-08"
+},
+"ROIV": {
+"industry": "Biotechnology",
+"name": "Roivant Sciences Ltd.",
+"sector": "Healthcare",
+"shares": 724561460,
+"updated": "2026-12-24"
 },
 "ROK": {
 "industry": "Specialty Industrial Machinery",
