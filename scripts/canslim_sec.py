@@ -1,4 +1,6 @@
 """Refresh public GAAP metrics for the index universe. No portfolio information."""
+import csv
+import io
 import json
 import math
 import time
@@ -76,8 +78,13 @@ def metrics(cik, facts, today):
 
 def main():
     prices = json.loads((ROOT / "canslim.json").read_text())["stocks"]
-    listing = read("https://www.sec.gov/files/company_tickers.json")
-    companies = {x["ticker"]: int(x["cik_str"]) for x in listing.values() if x["ticker"] in prices}
+    url = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
+    with urlopen(Request(url, headers=HEADER), timeout=45) as response:
+        listing = list(csv.DictReader(io.TextIOWrapper(response, encoding="utf-8-sig")))
+    companies = {x["Symbol"].replace(".", "-"): int(x["CIK"]) for x in listing
+                 if x["Symbol"].replace(".", "-") in prices and x["CIK"].isdigit()}
+    if len(companies) < 0.8 * len(prices):
+        raise RuntimeError("No valid constituent mapping")
     today = datetime.now(timezone.utc).date()
     tables = {cik: {} for cik in companies.values()}
 
