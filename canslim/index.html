@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CAN-SLIM評価" />
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest" crossorigin="use-credentials">
+  <title>CAN-SLIM 成長株評価 | GitHub版</title>
+  <link rel="stylesheet" href="./theme.css">
+  <link rel="stylesheet" href="./mobile.css">
+  <script defer src="./chart.js"></script>
+  <script defer src="./icons.js"></script>
+  <script defer src="./research.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body class="min-h-screen antialiased selection:bg-sky-500/30">
+  <!-- Toast notification -->
+  <div role="status" id="toast" class="fixed bottom-4 right-4 z-50 hidden max-w-sm rounded-xl border border-slate-700 bg-slate-900/95 px-4 py-3 text-sm shadow-2xl transition-all">
+    <div class="flex items-start gap-2.5">
+      <span id="toast-icon" class="mt-0.5 text-sky-400"></span>
+      <p id="toast-msg" class="text-slate-200 leading-snug"></p>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <div class="flex items-center gap-2.5">
+        <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-sky-500 to-indigo-600 text-white shadow-lg shadow-sky-500/20">
+          <i data-lucide="trending-up" class="h-5 w-5"></i>
+        </div>
+        <div>
+          <h1 class="text-base font-bold tracking-tight text-white sm:text-lg">CAN-SLIM 成長株評価</h1>
+          <p class="text-xs text-slate-400"><span id="connection"></span>GitHub版 · この端末に保存</p>
+        </div>
+      </div>
+
+      <button id="install" type="button"><i data-lucide="smartphone" class="w-4 h-4"></i>アプリ追加</button>
+      
+    </div>
+  </header>
+<nav class="flex items-center gap-1 rounded-xl border border-slate-800 bg-slate-900/80 p-1" role="tablist">
+        <button id="tab-btn-eval" type="button" data-tab="eval" class="tab-btn rounded-lg bg-sky-500/20 px-3 py-1.5 text-xs font-semibold text-sky-300 transition sm:text-sm" role="tab" aria-selected="true"><i data-lucide="chart-no-axes-combined"></i>
+          銘柄評価
+        </button>
+        <button id="tab-btn-list" type="button" data-tab="list" class="tab-btn rounded-lg px-3 py-1.5 text-xs font-medium text-slate-400 transition hover:text-slate-200 sm:text-sm" role="tab" aria-selected="false"><i data-lucide="list-ordered"></i>
+          比較一覧
+        </button>
+        <button id="tab-btn-rules" type="button" data-tab="rules" class="tab-btn rounded-lg px-3 py-1.5 text-xs font-medium text-slate-400 transition hover:text-slate-200 sm:text-sm" role="tab" aria-selected="false"><i data-lucide="book-open"></i>
+          ルール早見表
+        </button>
+      </nav>
+
+  <main class="mx-auto max-w-7xl px-4 py-5 sm:px-6">
+    <!-- ==================== TAB 1: 銘柄評価 ==================== -->
+    <section id="view-eval" class="space-y-5">
+      <!-- Top Bar: Preset Ticker Selector + Live API Fetch Drawer -->
+      <div class="glass-card rounded-2xl p-4">
+        <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+          <!-- Preset / Watchlist Pills -->
+          <div class="space-y-1.5">
+            <div class="flex items-center gap-2 text-xs font-medium text-slate-400">
+              <i data-lucide="layers" class="h-3.5 w-3.5 text-sky-400"></i>
+              <span>銘柄を選択</span>
+            </div>
+            <div id="ticker-pills" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <!-- Toggle Live Fetch / CSV Modal Controls -->
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-toggle-fetch" type="button" class="inline-flex items-center gap-1.5 rounded-xl border border-sky-500/40 bg-sky-500/15 px-3.5 py-2 text-xs font-semibold text-sky-300 transition hover:bg-sky-500/25 sm:text-sm">
+              <i data-lucide="plus" class="h-4 w-4"></i>
+              <span>銘柄追加</span>
+            </button>
+            <label for="csv-upload" class="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2 text-xs font-medium text-slate-200 transition hover:bg-slate-700 sm:text-sm">
+              <i data-lucide="file-spreadsheet" class="h-4 w-4 text-emerald-400"></i>
+              <span>CSV読込</span>
+              <input id="csv-upload" type="file" accept=".csv,text/csv" class="hidden" />
+            </label>
+          </div>
+        </div>
+
+        <div class="sync-line"><span id="sync-msg" role="status">市場データを確認中…</span><button type="button" id="refresh-all">全銘柄を更新</button></div>
+        <p id="refresh-result" role="status"></p>
+        <div class="pages-info"><a href="../">← 米国株 資金フロー</a><span>＊ 暫定点</span></div>
+        <div id="pack-offer" hidden>
+          <div><b>2026/12/24 調査データ</b><p id="pack-tickers"></p></div>
+          <button type="button" id="import-pack">6銘柄を追加</button>
+        </div>
+        <!-- Collapsible Live API Fetch Panel -->
+        <div id="fetch-panel" class="mt-4 hidden border-t border-slate-800 pt-4">
+          <label for="api-ticker">ティッカー</label>
+          <div class="symbol-entry">
+            <input id="api-ticker" type="text" autocapitalize="characters" autocomplete="off" spellcheck="false" list="symbol-options" maxlength="14" placeholder="例：MSFT"><datalist id="symbol-options"></datalist>
+            <button id="add-symbol" type="button">追加して評価</button>
+          </div>
+          <p class="hint">S&amp;P 500 構成銘柄の株価はキー不要。対象外も登録でき、CSVで補えます。＊は確認済みの項目による暫定点です。</p>
+          <div id="api-feedback" role="status" aria-live="polite"></div>
+          <details class="advanced"><summary>外部APIを指定する場合</summary><div class="api-fields">
+            <div><label for="api-provider">データ提供元</label>
+            <select id="api-provider">
+              <option value="alphavantage">Alpha Vantage（業績＋日足）</option>
+              <option value="finnhub">Finnhub（株価＋財務指標）</option>
+            </select></div>
+            <div><label for="api-key">APIキー</label>
+            <input autocomplete="off" id="api-key" type="password" placeholder="ご自身のAPIキーを入力"></div>
+          </div>
+          <a id="key-link" rel="noopener noreferrer" target="_blank"></a>
+          <p id="plan-info" class="hint"></p>
+          
+          <button id="btn-run-fetch" type="button"><i data-lucide="search" class="h-4 w-4"></i><span id="fetch-btn-label">取得して評価</span></button>
+          <p class="hint">キーは選択した提供元に直接送信します。アプリはキーを保存しません。</p></details>
+        </div>
+      </div>
+
+      <!-- Market Direction Alert Banner (M) -->
+      <div id="market-banner" class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm">
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="activity" class="h-5 w-5 shrink-0 text-amber-400"></i>
+          <div>
+            <span class="font-semibold text-amber-300">M｜市場環境</span>
+            <span id="market-banner-text" class="text-slate-200"></span>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <label for="market-regime-select" class="text-xs text-slate-400">相場を設定</label>
+          <select id="market-regime-select" class="rounded-lg border border-slate-700 bg-slate-900 px-2.5 py-1 text-xs font-medium text-white focus:border-sky-500 focus:outline-none">
+            <option value="bull">強気相場（上昇トレンド）</option>
+            <option value="neutral" selected>調整・反発局面（警戒）</option>
+            <option value="bear">弱気相場（下落トレンド）</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Summary Row: Stock Header + Overall Score + Radar Chart -->
+      <div class="grid grid-cols-1 gap-5 lg:grid-cols-12">
+        <!-- Left: Stock Info & Score Card -->
+        <div class="glass-card flex flex-col justify-between rounded-2xl p-5 lg:col-span-7">
+          <div>
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span id="stock-symbol" class="text-2xl font-bold tracking-tight text-white">NVDA</span>
+                  <span id="stock-exchange" class="rounded-md bg-slate-800 px-2 py-0.5 text-xs font-medium text-slate-300">NASDAQ</span>
+                  <span id="stock-source-badge" class="rounded-md bg-sky-500/15 px-2 py-0.5 text-xs font-medium text-sky-300">2026/12/24 実測</span>
+                </div>
+                <p id="stock-name" class="mt-0.5 text-sm text-slate-400">NVIDIA Corp</p>
+              </div>
+              <div class="text-right">
+                <div id="stock-price" class="text-2xl font-bold text-white">$141.83</div>
+                <div id="stock-high-dist" class="text-xs font-medium text-rose-400">52週高値比 -41.7%</div>
+              </div>
+            </div>
+
+            <p id="source-note"></p>
+            <details id="history"><summary>終値とスコアの履歴</summary><p class="text-xs text-slate-400">データを取り込んだ取引日が対象です。</p><div id="history-rows"></div></details>
+            <details id="research-info" hidden><summary id="research-title">決算と出典</summary><div id="research-body"></div></details><!-- Key Market Stats Grid -->
+            <div class="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+              <div class="rounded-xl bg-slate-900/80 p-3 border border-slate-800/80">
+                <div class="text-[11px] text-slate-400">52週高値 / 安値</div>
+                <div id="stat-52w" class="mt-1 text-xs font-semibold text-slate-100">$243.37 / $118.25</div>
+              </div>
+              <div class="rounded-xl bg-slate-900/80 p-3 border border-slate-800/80">
+                <div class="text-[11px] text-slate-400">時価総額 / PER</div>
+                <div id="stat-cap-pe" class="mt-1 text-xs font-semibold text-slate-100">$3.40T / 15.2x</div>
+              </div>
+              <div class="rounded-xl bg-slate-900/80 p-3 border border-slate-800/80">
+                <div class="text-[11px] text-slate-400">6カ月騰落 (対S&amp;P)</div>
+                <div id="stat-rs" class="mt-1 text-xs font-semibold text-rose-400">-27.5% (-28.5%)</div>
+              </div>
+              <div class="rounded-xl bg-slate-900/80 p-3 border border-slate-800/80">
+                <div class="text-[11px] text-slate-400">TTM EPS / ROE</div>
+                <div id="stat-eps-roe" class="mt-1 text-xs font-semibold text-emerald-400">$9.31 / 106.7%</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Overall Verdict Bar -->
+          <div class="mt-5 rounded-xl border border-slate-800 bg-slate-900/90 p-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div id="verdict-circle" class="flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-sky-400 bg-sky-500/10 text-xl font-bold text-sky-300">
+                  68
+                </div>
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-xs font-medium uppercase tracking-wider text-slate-400">CAN-SLIM 総合評価</span>
+                    <span id="verdict-badge" class="rounded-full bg-amber-500/20 px-2.5 py-0.5 text-xs font-bold text-amber-300">要観察（押し目/ベース待ち）</span>
+                  </div>
+                  <p id="verdict-summary" class="mt-1 text-xs leading-relaxed text-slate-300"></p>
+                </div>
+              </div>
+            </div>
+            <!-- 7 Mini Badges -->
+            <div id="mini-badges" class="mt-3 grid grid-cols-7 gap-1.5"></div>
+          </div>
+        </div>
+
+        <!-- Right: CAN-SLIM Radar Chart -->
+        <div class="glass-card rounded-2xl p-5 lg:col-span-5">
+          <div class="mb-2 flex items-center justify-between">
+            <h2 class="text-sm font-semibold text-white">CAN-SLIM 7要素バランス</h2>
+            <span class="text-xs text-slate-400">合格ライン: 75点</span>
+          </div>
+          <div class="relative h-64">
+            <canvas id="radar-chart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Price vs S&P 500 Chart + Risk Management Calculator -->
+      <div class="grid grid-cols-1 gap-5 lg:grid-cols-12">
+        <!-- Price Trajectory Chart -->
+        <div class="glass-card rounded-2xl p-5 lg:col-span-7">
+          <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-sm font-semibold text-white">株価推移</h2>
+              <p id="chart-subtitle" class="text-xs text-slate-400">過去6カ月の正規化リターン比較（開始日=100）</p>
+            </div>
+            <div class="flex items-center gap-1 rounded-lg bg-slate-900 p-1 border border-slate-800">
+              <button id="chart-mode-rel" type="button" class="rounded-md bg-sky-500/20 px-2.5 py-1 text-xs font-semibold text-sky-300">対S&amp;P500比較</button>
+              <button id="chart-mode-abs" type="button" class="rounded-md px-2.5 py-1 text-xs font-medium text-slate-400 hover:text-white">株価($)</button>
+            </div>
+          </div>
+          <div class="relative h-64">
+            <canvas id="price-chart"></canvas>
+          </div>
+        </div>
+
+        <!-- Risk Management & Trade Rules Calculator -->
+        <div class="glass-card rounded-2xl p-5 lg:col-span-5">
+          <div class="mb-3 flex items-center justify-between">
+            <h2 class="text-sm font-semibold text-white">オニール式 売買・損切り計算機</h2>
+            <span id="calc-regime-tag" class="rounded-md bg-amber-500/15 px-2 py-0.5 text-[11px] font-medium text-amber-300">警戒モード</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="calc-pivot" class="mb-1 block text-xs text-slate-400">ピボット / 買値 ($)</label>
+              <input id="calc-pivot" inputmode="decimal" min="0.01" type="number" step="0.01" class="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-sm font-semibold text-white focus:border-sky-500 focus:outline-none" />
+            </div>
+            <div>
+              <label for="calc-shares" class="mb-1 block text-xs text-slate-400">想定株数</label>
+              <input id="calc-shares" inputmode="numeric" type="number" min="1" step="1" value="10" class="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-sm font-semibold text-white focus:border-sky-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="mt-4 space-y-2 text-xs">
+            <div class="flex items-center justify-between rounded-xl border border-rose-500/30 bg-rose-500/10 px-3.5 py-2.5">
+              <div>
+                <div id="calc-stop-label" class="font-semibold text-rose-300">自動損切りライン (-7%〜-8%)</div>
+                <div class="text-[11px] text-rose-200/70">例外なく即損切りする絶対防衛ライン</div>
+              </div>
+              <div class="text-right">
+                <div id="calc-stop-price" class="text-sm font-bold text-rose-300">$130.48</div>
+                <div id="calc-stop-loss" class="text-[11px] text-rose-200/80">最大損失 -$113</div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between rounded-xl border border-sky-500/30 bg-sky-500/10 px-3.5 py-2.5">
+              <div>
+                <div class="font-semibold text-sky-300">買い追いかけ上限 (+5%)</div>
+                <div class="text-[11px] text-sky-200/70">ピボットから5%超の飛びつき買い厳禁</div>
+              </div>
+              <div class="text-right">
+                <div id="calc-chase-price" class="text-sm font-bold text-sky-300">$148.92</div>
+                <div class="text-[11px] text-sky-200/80">適正買いゾーン上限</div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-2.5">
+              <div>
+                <div id="calc-target-label" class="font-semibold text-emerald-300">基本利食い目標 (+20%〜+25%)</div>
+                <div class="text-[11px] text-emerald-200/70">損益比 3:1 を確保する標準ターゲット</div>
+              </div>
+              <div class="text-right">
+                <div id="calc-target-price" class="text-sm font-bold text-emerald-300">$170.20〜$177.29</div>
+                <div id="calc-target-gain" class="text-[11px] text-emerald-200/80">想定利益 +$284〜+$355</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8-Week Hold Rule Toggle -->
+          <div class="mt-3 rounded-xl border border-slate-800 bg-slate-900/80 p-3">
+            <label class="flex cursor-pointer items-start gap-2.5 text-xs">
+              <input id="calc-eight-week" type="checkbox" class="mt-0.5 h-4 w-4 rounded border-slate-600 bg-slate-800 text-sky-500" />
+              <div>
+                <span class="font-semibold text-slate-200">ブレイクアウト後 1〜3週間以内に +20% 到達した</span>
+                <p id="eight-week-msg" class="mt-0.5 text-[11px] text-slate-400">該当する場合は「8週間保有ルール」が発動します。</p>
+              </div>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detailed 7-Factor Breakdown & Interactive Tuning -->
+      <div class="glass-card rounded-2xl p-5">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-bold text-white">7要素の確認と調整</h2>
+            <p class="text-xs text-slate-400">最新決算やチャート観察に合わせて数値を微調整すると、即座に評価とグラフへ反映されます。</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="autosave-status" class="inline-flex items-center gap-1 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-medium text-emerald-300">
+              <i data-lucide="hard-drive" class="h-3 w-3"></i>
+              <span>自動保存オン</span>
+            </span>
+            <button id="btn-delete-stock" type="button" class="hidden inline-flex items-center gap-1 rounded-lg border border-rose-500/40 bg-rose-500/10 px-3 py-1.5 text-xs font-medium text-rose-300 hover:bg-rose-500/20">
+              <i data-lucide="trash-2" class="h-3.5 w-3.5"></i>
+              <span>この銘柄を削除</span>
+            </button>
+            <button id="btn-reset-stock" type="button" class="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-300 hover:bg-slate-700">
+              <i data-lucide="rotate-ccw" class="h-3.5 w-3.5"></i>
+              <span>初期値に戻す</span>
+            </button>
+          </div>
+        </div>
+        <div id="canslim-cards" class="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: 比較一覧 ==================== -->
+    <section id="view-list" class="hidden space-y-5">
+      <div class="glass-card rounded-2xl p-5">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base font-bold text-white">銘柄比較</h2>
+            <p class="text-xs text-slate-400">総合点順。＊は暫定点で、確定点の下に表示します。銘柄をタップすると詳細を開きます。</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-1 text-emerald-300">● 合格 (75+)</span>
+            <span class="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2.5 py-1 text-amber-300">▲ 注意 (45-74)</span>
+            <span class="inline-flex items-center gap-1 rounded-full bg-rose-500/15 px-2.5 py-1 text-rose-300">✕ 未達 (&lt;45)</span>
+            <button id="btn-export-json" type="button" class="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-800 px-2.5 py-1 text-slate-200 hover:bg-slate-700">
+              <i data-lucide="download" class="h-3.5 w-3.5 text-sky-400"></i>
+              <span>書き出す</span>
+            </button>
+            <label class="restore"><i data-lucide="folder-open" class="h-4 w-4"></i>JSON読込<input type="file" class="hidden" accept=".json,application/json" id="restore"></label>
+            <button id="btn-clear-storage" type="button" class="inline-flex items-center gap-1 rounded-lg border border-rose-500/30 bg-rose-500/10 px-2.5 py-1 text-rose-300 hover:bg-rose-500/20">
+              <i data-lucide="refresh-cw" class="h-3.5 w-3.5"></i>
+              <span>初期化</span>
+            </button>
+          </div>
+        </div>
+        <p class="mb-4 text-xs text-slate-400">一覧と買値はこのブラウザに保存されます。別端末への移行は「書き出す」と「JSON読込」を使います。「JSON読込」で調査データを追加・更新できます。バックアップの復元時は一覧を置き換えます。</p><div id="pending-section" hidden><h3>未評価の銘柄</h3><div id="pending-list"></div></div><div class="overflow-x-auto">
+          <table class="w-full min-w-[720px] border-collapse text-left text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-slate-800 text-xs uppercase text-slate-400">
+                <th class="py-3 pr-3">銘柄</th>
+                <th class="px-2 py-3 text-right">株価</th>
+                <th class="px-2 py-3 text-right">52週高値比</th>
+                <th class="px-2 py-3 text-center">総合点</th>
+                <th class="px-1.5 py-3 text-center">C</th>
+                <th class="px-1.5 py-3 text-center">A</th>
+                <th class="px-1.5 py-3 text-center">N</th>
+                <th class="px-1.5 py-3 text-center">S</th>
+                <th class="px-1.5 py-3 text-center">L</th>
+                <th class="px-1.5 py-3 text-center">I</th>
+                <th class="px-1.5 py-3 text-center">M</th>
+                <th class="pl-3 py-3 text-right">損切り水準</th>
+              </tr>
+            </thead>
+            <tbody id="watchlist-tbody" class="divide-y divide-slate-800/70"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: ルール早見表 ==================== -->
+    <section id="view-rules" class="hidden space-y-5">
+      <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
+        <div class="glass-card rounded-2xl p-5 space-y-3">
+          <h2 class="flex items-center gap-2 text-base font-bold text-white">
+            <i data-lucide="check-circle-2" class="h-5 w-5 text-sky-400"></i>
+            CAN-SLIM 7つの必須基準
+          </h2>
+          <ul class="space-y-2.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
+            <li><strong class="text-sky-300">C（当期四半期業績）:</strong> EPS前年同期比 <strong class="text-white">18〜20%以上</strong>（理想40〜100%超）かつ加速。売上も <strong class="text-white">25%以上</strong>増または加速。</li>
+            <li><strong class="text-sky-300">A（年間収益増加）:</strong> 過去3年連続で年間EPS <strong class="text-white">25%以上</strong>成長。ROEは <strong class="text-white">17%以上</strong>（理想25〜50%）。</li>
+            <li><strong class="text-sky-300">N（新興・新製品・新高値）:</strong> 新製品・経営陣・業界変化があり、正しく形成されたベースを抜けて新高値を付ける銘柄。</li>
+            <li><strong class="text-sky-300">S（需要と供給）:</strong> ピボット突破時に通常の <strong class="text-white">40〜50%以上</strong>の出来高急増。自社株買いや経営陣保有もプラス。</li>
+            <li><strong class="text-sky-300">L（主導株か停滞株か）:</strong> 市場を牽引するトップ企業。レラティブストレングス指数80〜90以上が目安。</li>
+            <li><strong class="text-sky-300">I（機関投資家の保有）:</strong> 優秀なファンドが保有し、直近四半期で保有社数が増加していること。</li>
+            <li><strong class="text-sky-300">M（市場の方向）:</strong> 下落相場では4銘柄中3銘柄が下がる。主要指数の「売り抜け日（出来高増で0.2%以上下落）」が4〜5日続けば警戒。</li>
+          </ul>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5 space-y-3">
+          <h2 class="flex items-center gap-2 text-base font-bold text-white">
+            <i data-lucide="shield-alert" class="h-5 w-5 text-rose-400"></i>
+            チャート・損切り・利食いの鉄則
+          </h2>
+          <ul class="space-y-2.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
+            <li><strong class="text-emerald-300">取っ手付きカップ:</strong> 7〜65週間（多くは3〜6カ月）で形成。底はV字よりU字、深さ12〜33%、取っ手の下落は強気相場で8〜12%以内。</li>
+            <li><strong class="text-emerald-300">追いかけ厳禁:</strong> 正しい買いポイント（ピボット）から <strong class="text-white">5%以上</strong>上がった株は追わない。</li>
+            <li><strong class="text-rose-300">7〜8%自動損切り:</strong> 買値から7〜8%下落したら例外なく即損切り（弱気相場なら3〜4%）。ナンピン買いは厳禁。</li>
+            <li><strong class="text-emerald-300">20〜25%利食い（損益比3:1）:</strong> 標準利食いは20〜25%。一度20%近く上がった株を損切りになるまで持ち続けない。</li>
+            <li><strong class="text-amber-300">8週間保有ルール:</strong> ピボット突破後 <strong class="text-white">1〜3週間で20%以上急騰</strong>した主導株は、最低8週間は保有して大化けを狙う。</li>
+            <li><strong class="text-sky-300">集中投資:</strong> 過度な分散（30〜50銘柄）は避け、厳選した <strong class="text-white">6〜7銘柄（最大10銘柄）</strong>に集中する。</li>
+          </ul>
+        </div>
+      </div>
+      <p class="text-center text-xs text-slate-500">
+        ※本ツールは書籍のフレームワークに基づく情報整理・分析補助を目的としており、特定の銘柄の売買を推奨するものではありません。
+      </p>
+    </section>
+  </main>
+
+  <!-- In-page confirmation modal -->
+  <div role="dialog" aria-modal="true" aria-labelledby="confirm-title" id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-sm rounded-2xl border border-slate-700 bg-slate-900 p-5 shadow-2xl">
+      <h3 id="confirm-title" class="text-base font-bold text-white">確認</h3>
+      <p id="confirm-body" class="mt-2 text-xs leading-relaxed text-slate-300"></p>
+      <div class="mt-5 flex justify-end gap-2">
+        <button id="confirm-cancel" type="button" class="rounded-lg border border-slate-700 bg-slate-800 px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:bg-slate-700">キャンセル</button>
+        <button id="confirm-ok" type="button" class="rounded-lg bg-rose-500 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-rose-400">実行する</button>
+      </div>
+    </div>
+  </div>
+
+<dialog id="howto"><form method="dialog"><h2>ホーム画面に追加</h2><p>このページをPixelのChromeで開き、右上の「︙」から「インストールしてショートカットを作成」または「ホーム画面に追加」を選びます。</p><p>「インストール」が表示されたらタップしてください。ショートカットのみの場合はChromeで開きます。</p><button>閉じる</button></form></dialog>
+</body>
+</html>

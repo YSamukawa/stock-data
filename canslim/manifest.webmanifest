@@ -1,0 +1,11 @@
+{
+ "id":"./", "name":"CAN-SLIM 成長株評価 GitHub版", "short_name":"CAN-SLIM GH",
+ "description":"成長株の7要素を評価し、銘柄の比較と売買ラインの計算ができます。",
+ "lang":"ja", "start_url":"./", "scope":"./", "display":"standalone",
+ "background_color":"#0b1120", "theme_color":"#0b1120",
+ "icons":[
+  {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+  {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+  {"src":"./mask-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ]
+}
