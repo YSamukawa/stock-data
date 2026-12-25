@@ -478,6 +478,47 @@ def compute(cons: pd.DataFrame, cache: dict, px: pd.DataFrame, short_hist: dict 
     }, stocks_series
 
 
+def export_canslim(px, cons):
+    """Reuse daily prices for the public universe. No personal watchlist or credentials."""
+    names = dict(zip(cons["yf_symbol"], cons["name"]))
+    # Keep the index download independent of the existing sector calculation.
+    benchmark = {}
+    try:
+        index = download_prices(["^GSPC"])
+        benchmark = {d: round(float(c), 4) for d, c in zip(index.date, index.close)
+                     if pd.notna(c) and c > 0 and math.isfinite(c)}
+    except Exception as exc:
+        log(f"CAN-SLIM index unavailable: {type(exc).__name__}")
+    data = {}
+    for sym, group in px.groupby("symbol"):
+        group = group.dropna(subset=["close", "high", "low", "volume"]).sort_values("date").drop_duplicates("date")
+        group = group[(group.close > 0) & (group.low > 0) & (group.high >= group.low) & (group.volume >= 0)]
+        if len(group) < 2:
+            continue
+        end = dt.date.fromisoformat(group.date.iloc[-1])
+        window = group[group.date > (end - dt.timedelta(days=364)).isoformat()]
+        recent = window[window.date >= (end - dt.timedelta(days=183)).isoformat()]
+        sample = recent.iloc[::5]
+        if sample.date.iloc[-1] != recent.date.iloc[-1]:
+            sample = pd.concat([sample, recent.tail(1)])
+        previous = group.volume.iloc[-51:-1]
+        name = names.get(sym)
+        item = dict(name=str(name) if pd.notna(name) else sym,
+                    dates=sample.date.tolist(), prices=sample.close.astype(float).round(4).tolist(),
+                    high52w=round(float(window.high.max()), 4), low52w=round(float(window.low.min()), 4),
+                    sessions=len(window), volume=int(group.volume.iloc[-1]))
+        if len(previous) == 50 and previous.mean() > 0:
+            item["volSurgePct"] = round(100 * (item["volume"] / float(previous.mean()) - 1), 1)
+        data[sym] = item
+    if len(data) < 0.8 * len(cons):
+        raise RuntimeError("insufficient coverage, preserving previous snapshot")
+    path = os.path.join(DATA_DIR, "canslim.json")
+    with open(path + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(dict(version=1, benchmark=benchmark, stocks=data), f, allow_nan=False, separators=(",", ":"))
+    os.replace(path + ".tmp", path)
+    log(f"CAN-SLIM: exported {len(data)} symbols")
+
+
 def main():
     cons = load_constituents()
     cache = refresh_cache(cons, load_cache())
@@ -503,6 +544,10 @@ def main():
         json.dump(out, f, separators=(",", ":"))
     with open(STOCKS_PATH, "w") as f:
         json.dump(series, f, separators=(",", ":"))
+    try:
+        export_canslim(px, cons)
+    except Exception as exc:
+        log(f"::warning::CAN-SLIM export skipped ({type(exc).__name__})")
     log(f"wrote {OUT_PATH}: as_of={out['as_of']} sectors={len(out['sectors'])} stocks={len(out['stocks'])}")
 
 
