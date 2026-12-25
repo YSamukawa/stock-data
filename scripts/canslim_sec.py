@@ -56,31 +56,29 @@ def metrics(symbol, facts, today):
 
 def fetch_one(symbol):
     from yfinance import Ticker
-    today = datetime.now(timezone.utc)
-    fields = {"quarterlyDilutedEPS": (EPS, "q"), "quarterlyTotalRevenue": (REV[0], "q"),
-              "annualDilutedEPS": (EPS, "y"), "annualStockholdersEquity": (EQUITY, "i"),
-              "annualNetIncome": (NET, "y")}
-    start = int(today.timestamp()) - 6 * 366 * 86400
-    url = (f"https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{symbol}"
-           f"?symbol={symbol}&type={','.join(fields)}&period1={start}&period2={int(today.timestamp())}")
+    ticker = Ticker(symbol)
     facts = {}
-    time.sleep(0.5)
-    try:
-        response = Ticker(symbol)._data.cache_get(url=url, timeout=15)
-        response.raise_for_status()
-        for series in response.json()["timeseries"]["result"]:
-            for key, field in fields.items():
-                for point in series.get(key) or []:
-                    if not point or point.get("currencyCode", "USD") != "USD":
-                        continue
-                    value = (point.get("reportedValue") or {}).get("raw")
-                    if isinstance(value, (int, float)) and point.get("asOfDate"):
-                        facts.setdefault(field, []).append({"end":point["asOfDate"], "val":value})
-        return metrics(symbol, facts, today.date())
-    except Exception as exc:
-        if symbol in ("AAPL", "MSFT", "MU"):
-            print(symbol, type(exc).__name__, flush=True)
-        return {}
+    debug = symbol in ("MSFT","MU","AAPL")
+    for report, freq, fields in [
+        (ticker.get_income_stmt, "quarterly", {EPS:"q", REV[0]:"q"}),
+        (ticker.get_income_stmt, "yearly", {EPS:"y", NET:"y"}),
+        (ticker.get_balance_sheet, "yearly", {EQUITY:"i"}),
+    ]:
+        time.sleep(0.23)
+        try:
+            data = report(freq=freq)
+            if debug:
+                print(symbol, freq, data.shape, [k for k in data.index if "EPS" in k or "Revenue" in k],
+                      list(map(str, data.columns[:2])), flush=True)
+            for key, unit in fields.items():
+                if key in data.index:
+                    for stamp,value in data.loc[key].items():
+                        if stamp is not None and math.isfinite(float(value)):
+                            facts.setdefault((key,unit),[]).append(dict(end=stamp.date().isoformat(),val=float(value)))
+        except Exception as exc:
+            if debug:
+                print(symbol, freq, type(exc).__name__, flush=True)
+    return metrics(symbol, facts, datetime.now(timezone.utc).date())
 
 
 def main():
