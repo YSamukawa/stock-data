@@ -1,4 +1,4 @@
-const version='canslim-gh-shell-v1';
+const version='canslim-gh-shell-v2';
 const url=p=>new URL(p,self.registration.scope).href;
 const assets=['./','theme.css','mobile.css','app.js','research.js','chart.js','icons.js','manifest.webmanifest','icon-192.png','icon-512.png','mask-512.png'].map(url);
 self.addEventListener('install',e=>e.waitUntil((async()=>{

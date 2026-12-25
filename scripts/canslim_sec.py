@@ -1,39 +1,16 @@
-"""Refresh public GAAP metrics for the index universe. No portfolio information."""
-import csv
-import io
+"""Refresh US stock financial metrics using the same Yahoo feed as the price workflow."""
 import json
 import math
+import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timezone
 from pathlib import Path
-from urllib.request import urlopen, Request
-from urllib.error import HTTPError
 
 ROOT = Path(__file__).resolve().parent.parent / "data"
-SEC = "https://data.sec.gov/api/xbrl/"
-HEADER = {"User-Agent": "StockData financial ratios (https://github.com/YSamukawa/stock-data/issues)"}
-EPS, NET, EQUITY = "EarningsPerShareDiluted", "NetIncomeLoss", "StockholdersEquity"
-REV = ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues", "SalesRevenueNet"]
-
-
-def read(url):
-    for attempt in range(3):
-        time.sleep(0.4)
-        try:
-            with urlopen(Request(url, headers=HEADER), timeout=40) as response:
-                return json.load(response)
-        except HTTPError as exc:
-            if exc.code == 404:
-                return {}
-            if exc.code in (403, 429):
-                raise
-        except (TimeoutError, OSError):
-            pass
-        time.sleep(4 * (attempt + 1))
-    return {}
-
-
-def metrics(cik, facts, today):
+EPS, NET, EQUITY = "DilutedEPS", "NetIncome", "StockholdersEquity"
+REV = ["TotalRevenue"]
+def metrics(symbol, facts, today):
     def series(keys, unit):
         items = {}
         for k in keys:
@@ -52,7 +29,7 @@ def metrics(cik, facts, today):
     end = max(q)
     if (today - end).days > 205:
         return {}
-    result = dict(period=end.isoformat(), source=f"{SEC}companyfacts/CIK{cik:010d}.json")
+    result = dict(period=end.isoformat(), source=f"https://finance.yahoo.com/quote/{symbol}/financials/")
     for name, xs in (("qEpsGrowth", q), ("qRevGrowth", series(REV, "q"))):
         base = prior(xs, end)
         if end in xs and base is not None and base > 0:
@@ -76,44 +53,61 @@ def metrics(cik, facts, today):
     return result
 
 
+
+def fetch_one(symbol):
+    from yfinance import Ticker
+    today = datetime.now(timezone.utc)
+    fields = {"quarterlyDilutedEPS": (EPS, "q"), "quarterlyTotalRevenue": (REV[0], "q"),
+              "annualDilutedEPS": (EPS, "y"), "annualStockholdersEquity": (EQUITY, "i"),
+              "annualNetIncome": (NET, "y")}
+    start = int(today.timestamp()) - 6 * 366 * 86400
+    url = (f"https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{symbol}"
+           f"?symbol={symbol}&type={','.join(fields)}&period1={start}&period2={int(today.timestamp())}")
+    facts = {}
+    time.sleep(0.5)
+    try:
+        response = Ticker(symbol)._data.cache_get(url=url, timeout=15)
+        response.raise_for_status()
+        for series in response.json()["timeseries"]["result"]:
+            for key, field in fields.items():
+                for point in series.get(key) or []:
+                    if not point or point.get("currencyCode", "USD") != "USD":
+                        continue
+                    value = (point.get("reportedValue") or {}).get("raw")
+                    if isinstance(value, (int, float)) and point.get("asOfDate"):
+                        facts.setdefault(field, []).append({"end":point["asOfDate"], "val":value})
+        return metrics(symbol, facts, today.date())
+    except Exception as exc:
+        if symbol in ("AAPL", "MSFT", "MU"):
+            print(symbol, type(exc).__name__, flush=True)
+        return {}
+
+
 def main():
     prices = json.loads((ROOT / "canslim.json").read_text())["stocks"]
-    url = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
-    with urlopen(Request(url, headers=HEADER), timeout=45) as response:
-        listing = list(csv.DictReader(io.TextIOWrapper(response, encoding="utf-8-sig")))
-    companies = {x["Symbol"].replace(".", "-"): int(x["CIK"]) for x in listing
-                 if x["Symbol"].replace(".", "-") in prices and x["CIK"].isdigit()}
-    if len(companies) < 0.8 * len(prices):
-        raise RuntimeError("No valid constituent mapping")
-    today = datetime.now(timezone.utc).date()
-    tables = {cik: {} for cik in companies.values()}
-
-    def collect(key, period, unit):
-        denom = "USD-per-shares" if key == EPS else "USD"
-        data = read(f"{SEC}frames/us-gaap/{key}/{denom}/{period}.json")
-        for row in data.get("data", []):
-            cik = int(row["cik"])
-            if cik in tables:
-                tables[cik].setdefault((key,unit),[]).append(row)
-    now = today.year * 4 + (today.month - 1) // 3
-    for number in range(now, now - 9, -1):
-        period = f"CY{number//4}Q{number%4+1}"
-        for tag in [EPS, *REV]:
-            collect(tag, period, "q")
-        collect(EQUITY, period+"I", "i")
-    for year in range(today.year, today.year-6, -1):
-        collect(EPS, f"CY{year}", "y")
-        if today.year-year <= 2:
-            collect(NET, f"CY{year}", "y")
-    out = {}
-    for symbol, cik in companies.items():
-        m = metrics(cik,tables[cik],today)
-        if m:
-            out[symbol] = m
+    symbols = sorted(s for s in prices if re.fullmatch(r"[A-Z][A-Z0-9.-]{0,13}", s))
+    path = ROOT / "canslim-financials.json"
+    old = json.loads(path.read_text())["stocks"] if path.exists() else {}
+    out = {s:v for s,v in old.items() if s in symbols}
+    # Verify the data source before continuing to the full universe.
+    sample = [s for s in ("MSFT","AAPL","MU","GOOG","NVDA") if s in symbols]
+    order = sample + [s for s in symbols if s not in sample]
+    good = 0
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        for i in range(0, len(order), 20):
+            for symbol, result in zip(order[i:i+20], pool.map(fetch_one, order[i:i+20])):
+                if not result:
+                    continue
+                good += 1
+                if out.get(symbol,{}).get("period","") <= result["period"]:
+                    out[symbol] = result
+            print("Reports read:", good, flush=True)
+            if not good:
+                raise RuntimeError("Provider unavailable. Existing data retained.")
     if len(out) < 0.55 * len(prices):
-        raise RuntimeError("Insufficient SEC coverage. Prior data retained.")
-    print("SEC quarterly data:",len(out))
-    (ROOT / "canslim-sec.json").write_text(json.dumps({"version":1,"asOf":today.isoformat(),"stocks":out},sort_keys=True,separators=(",",":")))
+        raise RuntimeError("Insufficient coverage. Existing data retained.")
+    path.write_text(json.dumps({"version":1, "asOf":datetime.now(timezone.utc).date().isoformat(),
+                                "stocks":out},sort_keys=True,separators=(",",":")))
 
 
 if __name__ == "__main__":

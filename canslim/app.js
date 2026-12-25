@@ -228,7 +228,7 @@ async function loadPublic(force=false){
   syncMsg('市場データを確認中…');
   const [prices,sec]=await Promise.all([
    readPublic('canslim.json',p=>p.version===1&&Object.keys(p.stocks||{}).length>0&&typeof latest(p)==='string'),
-   readPublic('canslim-sec.json',p=>p.version===1&&typeof p.stocks==='object')
+   readPublic('canslim-financials.json',p=>p.version===1&&typeof p.stocks==='object')
   ]);
   if(prices&&(!pricePack||latest(prices)>=latest(pricePack)))pricePack=prices;
   if(sec)financials=sec.stocks;
@@ -782,14 +782,14 @@ function setupApp(){
       const circle = document.getElementById('verdict-circle');
       circle.textContent = res.total+(res.partial&&res.total!=='—'?'＊':'');
       if(s.asOf){
-       const parts=[s.period?'SEC 決算期末 '+s.period:'SEC 決算未取得'];
+       const parts=[s.period?'Yahoo Finance 決算期末 '+s.period:'決算未取得'];
        if(s.fallback?.length)parts.push('一部に2026/12/24の調査値を使用');
        if(s.overrides?.length)parts.push('手動調整 '+s.overrides.length+' 項目を優先');
        if(s.missing.includes('high52w')){distEl.textContent='52週未満';byId('stat-52w').textContent='期間内 '+byId('stat-52w').textContent}
        if(s.missing.includes('spReturn'))rsEl.textContent=s.missing.includes('return6m')?'—':s.return6m.toFixed(1)+'%（比較なし）';
        byId('source-note').textContent=parts.join(' · ');
-       if(/^https:\/\/data\.sec\.gov\/api\/xbrl\/companyfacts\/CIK[0-9]+\.json$/.test(s.sec)){
-        const a=document.createElement('a');a.href=s.sec;a.target='_blank';a.rel='noopener noreferrer';a.textContent='　SEC 原資料 ↗';byId('source-note').append(a)
+       if(s.sec==='https://finance.yahoo.com/quote/'+s.symbol.replace('.','-')+'/financials/'){
+        const a=document.createElement('a');a.href=s.sec;a.target='_blank';a.rel='noopener noreferrer';a.textContent='　決算データ ↗';byId('source-note').append(a)
        }
        byId('stat-eps-roe').textContent=(s.epsTtm?'$'+s.epsTtm.toFixed(2):'—')+' / '+(s.missing.includes('roe')?'—':s.roe.toFixed(1)+'%');
       }
